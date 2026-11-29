@@ -57,10 +57,15 @@
       "id": "watched-04",
       "title": "The Remarried Empress",
       "title_pt": "A Imperatriz se casou novamente",
-      "country": "China",
-      "year": null,
+      "country": "South Korea",
+      "year": 2026,
       "episodes": 10,
-      "cast": [],
+      "cast": [
+        "Shin Min-a",
+        "Ju Ji-hoon",
+        "Lee Jong-suk",
+        "Lee Se-young"
+      ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
@@ -91,8 +96,12 @@
       "title_pt": "",
       "country": "China",
       "year": 2019,
-      "episodes": null,
-      "cast": [],
+      "episodes": 40,
+      "cast": [
+        "Zhao Lusi",
+        "Li Hongyi",
+        "Wu Junyu"
+      ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
@@ -660,7 +669,7 @@
       "title_pt": "",
       "country": "China",
       "year": 2017,
-      "episodes": null,
+      "episodes": 58,
       "cast": [
         "Yang Mi",
         "Mark Chao"
