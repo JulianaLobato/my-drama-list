@@ -1683,7 +1683,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 115,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1692,7 +1692,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 114
+      "current_chapter": 114,
+      "chapters_source": "https://tapas.io/series/into-the-light-once-again/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-098",
@@ -1755,7 +1757,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 128,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1764,7 +1766,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 105
+      "current_chapter": 105,
+      "chapters_source": "https://tapas.io/series/just-leave-me-be/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-102",
@@ -1791,7 +1795,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 215,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1800,7 +1804,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 99
+      "current_chapter": 99,
+      "chapters_source": "https://tapas.io/series/charlotte-and-her-5-disciples/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-104",
@@ -1899,7 +1905,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 102,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1908,7 +1914,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 91
+      "current_chapter": 91,
+      "chapters_source": "https://tapas.io/series/kill-the-villainess/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-110",
@@ -1989,7 +1997,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 232,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1998,7 +2006,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 85
+      "current_chapter": 85,
+      "chapters_source": "https://tapas.io/series/i-shall-master-this-family/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-115",
@@ -2098,7 +2108,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 130,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2107,7 +2117,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 65
+      "current_chapter": 65,
+      "chapters_source": "https://tapas.io/series/how-to-hide-the-emperors-child/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-121",
@@ -2224,7 +2236,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 113,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2233,7 +2245,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 56
+      "current_chapter": 56,
+      "chapters_source": "https://tapas.io/series/the-villainess-is-a-marionette/info",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-128",
@@ -2296,7 +2310,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 107,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2305,7 +2319,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 22
+      "current_chapter": 22,
+      "chapters_source": "https://asuracomix.com/manhwa/of-all-things-i-became-a-crow/",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-132",
