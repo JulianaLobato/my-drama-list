@@ -5087,10 +5087,10 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null,
+      "rating": 8,
       "format": "manhwa"
     },
     {
@@ -5125,6 +5125,23 @@
       "list": "library",
       "cover": "",
       "rating": 6,
+      "format": "manhwa"
+    },
+    {
+      "id": "webtoon-298",
+      "title": "The Remarried Empress",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": 139,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
       "format": "manhwa"
     }
   ],
