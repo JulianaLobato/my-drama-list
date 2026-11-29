@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "last_updated": "2026-11-29",
-  "dramas": [
+  "items": [
     {
       "id": "watched-01",
       "title": "Love Between Fairy and Devil",
@@ -17,7 +17,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-02",
@@ -31,7 +32,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-03",
@@ -45,7 +47,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-04",
@@ -59,7 +62,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-05",
@@ -73,7 +77,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-06",
@@ -87,7 +92,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-07",
@@ -104,7 +110,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-08",
@@ -121,7 +128,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-09",
@@ -140,7 +148,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-10",
@@ -154,7 +163,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-11",
@@ -168,7 +178,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-12",
@@ -182,7 +193,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-13",
@@ -199,7 +211,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-14",
@@ -216,7 +229,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-15",
@@ -233,7 +247,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-16",
@@ -247,7 +262,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-17",
@@ -264,7 +280,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-18",
@@ -281,7 +298,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-19",
@@ -295,7 +313,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-20",
@@ -309,7 +328,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-21",
@@ -326,7 +346,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-22",
@@ -343,7 +364,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-23",
@@ -360,7 +382,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-24",
@@ -377,7 +400,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-25",
@@ -394,7 +418,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-26",
@@ -412,7 +437,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-27",
@@ -429,7 +455,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-28",
@@ -446,7 +473,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-29",
@@ -463,7 +491,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-30",
@@ -480,7 +509,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-31",
@@ -497,7 +527,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-32",
@@ -514,7 +545,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-33",
@@ -531,7 +563,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-34",
@@ -548,7 +581,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-35",
@@ -562,7 +596,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-36",
@@ -580,7 +615,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-37",
@@ -597,7 +633,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-38",
@@ -614,7 +651,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-39",
@@ -631,7 +669,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-40",
@@ -648,7 +687,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-41",
@@ -662,7 +702,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-42",
@@ -679,7 +720,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-43",
@@ -696,7 +738,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-44",
@@ -713,7 +756,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-45",
@@ -727,7 +771,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-46",
@@ -744,7 +789,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-47",
@@ -761,7 +807,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-48",
@@ -778,7 +825,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-49",
@@ -795,7 +843,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-50",
@@ -809,7 +858,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-51",
@@ -826,7 +876,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-52",
@@ -843,7 +894,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-53",
@@ -860,7 +912,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-54",
@@ -877,7 +930,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-55",
@@ -894,7 +948,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-56",
@@ -911,7 +966,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-57",
@@ -928,7 +984,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-58",
@@ -945,7 +1002,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-59",
@@ -962,7 +1020,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-60",
@@ -979,7 +1038,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-61",
@@ -996,7 +1056,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watched-62",
@@ -1013,7 +1074,8 @@
       "status": "completed",
       "list": "library",
       "cover": "",
-      "rating": null
+      "rating": null,
+      "format": "drama"
     },
     {
       "id": "watchlist-01",
@@ -1027,7 +1089,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-02",
@@ -1041,7 +1104,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-03",
@@ -1055,7 +1119,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-04",
@@ -1069,7 +1134,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-05",
@@ -1083,7 +1149,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-06",
@@ -1097,7 +1164,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-07",
@@ -1111,7 +1179,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-08",
@@ -1125,7 +1194,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-09",
@@ -1139,7 +1209,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-10",
@@ -1153,7 +1224,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-11",
@@ -1167,7 +1239,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-12",
@@ -1181,7 +1254,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-13",
@@ -1195,7 +1269,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-14",
@@ -1209,7 +1284,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-15",
@@ -1223,7 +1299,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-16",
@@ -1237,7 +1314,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-17",
@@ -1251,7 +1329,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-18",
@@ -1265,7 +1344,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-19",
@@ -1279,7 +1359,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-20",
@@ -1293,7 +1374,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-21",
@@ -1307,7 +1389,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-22",
@@ -1321,7 +1404,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-23",
@@ -1335,7 +1419,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-24",
@@ -1349,7 +1434,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-25",
@@ -1363,7 +1449,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-26",
@@ -1377,7 +1464,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-27",
@@ -1391,7 +1479,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-28",
@@ -1405,7 +1494,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-29",
@@ -1419,7 +1509,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-30",
@@ -1433,7 +1524,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": ""
+      "notes": "",
+      "format": "drama"
     },
     {
       "id": "watchlist-31",
@@ -1447,7 +1539,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": "⌚"
+      "notes": "⌚",
+      "format": "drama"
     },
     {
       "id": "watchlist-32",
@@ -1461,7 +1554,8 @@
       "status": "planned",
       "list": "watchlist",
       "cover": "",
-      "notes": "⌚"
+      "notes": "⌚",
+      "format": "drama"
     }
   ]
 }
