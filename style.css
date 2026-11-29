@@ -204,3 +204,25 @@ body.detail-open{overflow:hidden}
 .detail-manual-actions button{padding:10px 15px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
 .detail-manual-actions .detail-save-edit{border-color:#59465b;background:#59465b;color:#fff}
 @media(max-width:600px){.detail-manual-grid{grid-template-columns:1fr}.detail-manual-editor{padding:13px}}
+
+/* Cadastro rápido de novas obras */
+.collection-top{flex-wrap:wrap}
+.add-item-toggle{display:flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid #cfc1cc;border-radius:4px;background:#59465b;color:#fff;cursor:pointer;font:600 11px "DM Sans",sans-serif;white-space:nowrap}
+.add-item-toggle>span{font:300 25px/1 "DM Sans",sans-serif}
+.add-item-toggle small{font:inherit}
+.add-item-toggle:hover,.add-item-toggle.active{background:#79647a}
+.add-item-card{margin:22px 0 25px;padding:24px;border:1px solid #ded5dc;background:#f7f2f5;box-shadow:0 8px 24px rgba(43,31,43,.06)}
+.add-item-heading{margin-bottom:18px}
+.add-item-heading .eyebrow{color:#8a6e83}
+.add-item-heading h3{margin:5px 0;color:#554052;font:600 20px Manrope,sans-serif}
+.add-item-heading p{margin:0;color:#8d858e;font-size:11px}
+.add-item-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.add-item-card .detail-field{display:grid;gap:6px;color:#756b77;font-size:10px}
+.add-item-card input,.add-item-card select,.add-item-card textarea{width:100%;min-width:0;padding:10px 12px;border:1px solid #ded5dc;border-radius:3px;background:#fffdfc;color:#554052;font:500 12px "DM Sans",sans-serif}
+.add-item-card textarea{resize:vertical}
+.add-item-card input:focus,.add-item-card select:focus,.add-item-card textarea:focus{outline:2px solid #b99ba9;outline-offset:2px}
+.add-item-summary{margin-top:13px}
+.add-item-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:17px}
+.add-item-actions button{padding:10px 16px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
+.add-item-actions .add-item-save{border-color:#59465b;background:#59465b;color:#fff}
+@media(max-width:650px){.add-item-grid{grid-template-columns:1fr}.add-item-card{padding:16px}.add-item-toggle small{display:none}.collection-top{align-items:center}.search-wrap{width:100%;order:3}}
