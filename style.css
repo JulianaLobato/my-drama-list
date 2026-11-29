@@ -119,3 +119,5 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:15px;pa
 /* Ícones de classificação: traço vetorial padronizado */
 .favorite-badge svg{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .favorite-badge--dropped{font-size:21px}
+
+.drama-summary{margin:9px 0 11px;color:#756b76;font-size:10px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
