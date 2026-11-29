@@ -2536,7 +2536,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 70,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2545,7 +2545,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 16
+      "current_chapter": 16,
+      "chapters_source": "https://manhwaindex.com/manhwa/5500-shades-of-the-demon-king",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-143",
@@ -2554,7 +2556,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 100,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2563,7 +2565,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 10
+      "current_chapter": 10,
+      "chapters_source": "https://manhwaindex.com/manhwa/princess-in-the-rough",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-144",
@@ -2592,7 +2596,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 105,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2601,7 +2605,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 11
+      "current_chapter": 11,
+      "chapters_source": "https://ozzo.tv/manga/147728/",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-146",
@@ -2610,7 +2616,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 105,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2619,7 +2625,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": null
+      "current_chapter": null,
+      "chapters_source": "https://ozzo.tv/manga/147728/",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-147",
@@ -2726,7 +2734,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 130,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2735,7 +2743,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 16
+      "current_chapter": 16,
+      "chapters_source": "https://nextchapter.moe/series/empress-empress-80183",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-153",
