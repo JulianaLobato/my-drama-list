@@ -226,3 +226,30 @@ body.detail-open{overflow:hidden}
 .add-item-actions button{padding:10px 16px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
 .add-item-actions .add-item-save{border-color:#59465b;background:#59465b;color:#fff}
 @media(max-width:650px){.add-item-grid{grid-template-columns:1fr}.add-item-card{padding:16px}.add-item-toggle small{display:none}.collection-top{align-items:center}.search-wrap{width:100%;order:3}}
+
+/* Cadastro integrado à expansão de detalhes dos cards */
+.add-item-toggle{margin-left:auto}
+.adding-item .detail-dialog{width:min(930px,100%);background:#f5f0f1}
+.adding-item .detail-edit-toggle{display:none}
+.add-item-layout{grid-template-columns:minmax(190px,.78fr) 1.22fr;align-items:stretch;gap:30px;padding:30px}
+.add-item-art{display:flex;flex-direction:column;gap:12px;min-width:0}
+.add-item-art-frame{position:relative;display:flex;flex:1;min-height:440px;flex-direction:column;justify-content:space-between;overflow:hidden;padding:25px;background:linear-gradient(155deg,#d8cbd5 0%,#9b8498 48%,#403744 100%);color:#fff}
+.add-item-art-frame:before,.add-item-art-frame:after{position:absolute;content:"";border:1px solid rgba(255,255,255,.28);border-radius:50%;width:280px;height:280px;right:-110px;top:75px}
+.add-item-art-frame:after{width:210px;height:210px;right:-75px;top:110px}
+.add-art-mark{position:relative;z-index:1;font:500 52px Manrope,sans-serif;letter-spacing:-5px}
+.add-art-kicker{position:relative;z-index:1;font:500 10px/1.8 "DM Sans",sans-serif;letter-spacing:3px}
+.add-art-symbol{position:relative;z-index:1;align-self:flex-end;font-size:36px;color:#e7d8e2}
+.add-item-art>p{margin:0;color:#978b98;font-size:8px;letter-spacing:2px}
+.add-item-copy{padding:14px 0 12px}
+.add-item-copy h2{margin:8px 0;font:600 clamp(25px,4vw,36px) Manrope,sans-serif;line-height:1.1;letter-spacing:-1px}
+.add-item-copy .detail-subtitle{margin-bottom:22px}
+.add-item-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.add-item-grid .detail-field{min-width:0}
+.add-item-grid input,.add-item-grid select,.add-item-summary textarea{width:100%;min-width:0;padding:10px 11px;border:1px solid #ded5dc;border-radius:3px;background:#fffdfc;color:#554052;font:500 11px "DM Sans",sans-serif}
+.add-item-grid input:focus,.add-item-grid select:focus,.add-item-summary textarea:focus{outline:2px solid #b99ba9;outline-offset:2px}
+.add-item-summary{margin-top:13px}
+.add-item-summary textarea{resize:vertical;line-height:1.6}
+.add-item-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}
+.add-item-actions button{padding:10px 15px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
+.add-item-actions .add-item-save{border-color:#59465b;background:#59465b;color:#fff}
+@media(max-width:650px){.add-item-layout{grid-template-columns:1fr;gap:16px;padding:18px}.add-item-art-frame{min-height:135px;padding:15px}.add-art-mark{font-size:36px}.add-item-grid{grid-template-columns:1fr}.add-item-copy{padding:8px 0}.adding-item .detail-dialog{max-height:92vh}}
