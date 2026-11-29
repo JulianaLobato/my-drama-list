@@ -148,3 +148,19 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:15px;pa
 .detail-summary p{margin:0;color:#665d67;font-size:13px;line-height:1.8;white-space:pre-line}
 body.detail-open{overflow:hidden}
 @media(max-width:600px){.detail-modal{padding:10px}.detail-dialog{max-height:92vh}.detail-layout{grid-template-columns:minmax(105px,.7fr) 1.3fr;gap:16px;padding:18px}.detail-copy{padding:24px 0 10px}.detail-copy h2{font-size:23px}.detail-facts,.detail-cast,.detail-summary p{font-size:11px}.detail-summary h3{font-size:15px}}
+
+
+/* Status sempre visível; edição de status e favorito somente ao acionar o lápis */
+.status-indicator{display:inline-flex;align-items:center;max-width:calc(100% - 42px);margin:0 0 10px;padding:5px 9px;border-radius:3px;background:#eee9ef;color:#68576a;font-size:9px;font-weight:600;line-height:1.2;letter-spacing:.1px}
+.status-indicator--watching{background:#e8eef3;color:#526d83}
+.status-indicator--completed{background:#e8efea;color:#55745e}
+.status-indicator--planned{background:#f1eaf0;color:#80657b}
+.status-indicator--dropped{background:#f4e8e7;color:#a85e58}
+.card-edit-button{position:absolute;top:10px;right:10px;z-index:4;display:grid;place-items:center;width:29px;height:29px;padding:0;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(250,247,249,.96);color:#725d70;box-shadow:0 2px 9px rgba(35,24,36,.14);cursor:pointer;transition:background .18s,color .18s,transform .18s}
+.card-edit-button:hover,.card-edit-button:focus-visible{background:#554052;color:#fff;transform:scale(1.06);outline:none}
+.card-edit-button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.favorite-badge{right:46px;width:29px;height:29px;font-size:16px}
+.favorite-badge svg{width:17px;height:17px}
+.status-editor,.favorite-editor{display:none}
+.drama-card.is-editing .status-editor,.drama-card.is-editing .favorite-editor{display:flex}
+.drama-card.is-editing .card-edit-button{background:#554052;color:#fff}
