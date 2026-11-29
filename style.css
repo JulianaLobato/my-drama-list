@@ -33,3 +33,10 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:15px;pa
 .format-tabs { margin-top: 4px; }
 .format-tabs .tab { white-space: nowrap; }
 .format-tabs .tab:focus-visible, .filters select:focus-visible, .search-wrap:focus-within { outline: 2px solid #9b7f95; outline-offset: 2px; }
+
+/* Progresso local de episódios */
+.episode-progress{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 10px;color:var(--muted,#a69da8);font-size:.78rem}
+.episode-control{display:inline-flex;align-items:center;gap:6px}
+.episode-input{width:58px;padding:6px 8px;border:1px solid rgba(190,170,190,.35);border-radius:8px;background:rgba(255,255,255,.06);color:inherit;font:inherit;text-align:center}
+.episode-input:focus{outline:2px solid #a88aa4;outline-offset:2px}
+.episode-control small{font-size:.72rem;opacity:.75}
