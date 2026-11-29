@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1ed">
+  <meta name="description" content="Minha biblioteca pessoal de dramas.">
+  <title>My Drama Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="My Drama Library - início">
+      <span class="brand-mark">✿</span>
+      <span><strong>My Drama</strong><small>LIBRARY</small></span>
+    </a>
+    <span class="header-note">um cantinho para minhas histórias favoritas</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">MINHA COLEÇÃO PARTICULAR</p>
+      <h1>My Drama Library</h1>
+      <p class="hero-copy">Histórias que me encantaram, personagens que ficaram e novas jornadas para descobrir.</p>
+      <div class="stats" aria-live="polite">
+        <article class="stat-card"><strong id="total-count">0</strong><span>na biblioteca</span></article>
+        <article class="stat-card"><strong id="completed-count">0</strong><span>assistidos</span></article>
+        <article class="stat-card"><strong id="watchlist-count">0</strong><span>quero assistir</span></article>
+      </div>
+    </section>
+
+    <section class="library-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE SUA COLEÇÃO</p><h2>Minha biblioteca</h2></div>
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Buscar um drama..." aria-label="Buscar um drama"></label>
+      </div>
+
+      <nav class="tabs" aria-label="Seções da biblioteca">
+        <button class="tab active" data-view="all">Todos <span id="tab-all-count">0</span></button>
+        <button class="tab" data-view="kdrama">K-dramas</button>
+        <button class="tab" data-view="cdrama">C-dramas</button>
+        <button class="tab" data-view="other">Outros países</button>
+        <button class="tab" data-view="watchlist">Quero assistir <span id="tab-watchlist-count">0</span></button>
+      </nav>
+
+      <div class="filters">
+        <label>País
+          <select id="country-filter"><option value="">Todos os países</option><option value="South Korea">Coreia do Sul</option><option value="China">China</option><option value="Other">Outros</option></select>
+        </label>
+        <label>Status
+          <select id="status-filter"><option value="">Todos</option><option value="completed">Concluído</option><option value="watching">Assistindo</option><option value="planned">Quero assistir</option></select>
+        </label>
+        <label>Ordenar
+          <select id="sort-filter"><option value="title">Nome (A–Z)</option><option value="year-desc">Ano (mais recente)</option><option value="watched-desc">Ano assistido</option></select>
+        </label>
+      </div>
+
+      <div id="drama-grid" class="drama-grid" aria-live="polite">
+        <div class="empty-state"><span>✿</span><h3>Sua biblioteca está começando</h3><p>Em breve seus dramas aparecerão aqui.</p></div>
+      </div>
+      <p id="load-message" class="load-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer><span>Feito com carinho para guardar boas histórias.</span><span>MY DRAMA LIBRARY · <span id="current-year"></span></span></footer>
+</body>
+</html>
