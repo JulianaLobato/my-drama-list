@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=15">
-  <script src="app.js?v=34" defer></script>
+  <script src="app.js?v=35" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -37,7 +37,7 @@
     </section>
     <section class="collection container" id="minha-lista">
       <div class="collection-top"><div><p class="eyebrow light-eyebrow">SEU ACERVO PESSOAL</p><h2>Minha lista<span>.</span></h2><p class="section-description">Tudo o que você acompanha, já viu ou quer conhecer.</p></div>
-        <label class="search-wrap"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar na minha lista..." aria-label="Buscar na minha lista"></label>
+        <button id="add-item-toggle" class="add-item-toggle" type="button" aria-label="Adicionar drama ou webtoon" title="Adicionar obra"><span aria-hidden="true">+</span><small>Adicionar obra</small></button><label class="search-wrap"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar na minha lista..." aria-label="Buscar na minha lista"></label>
       </div>
       <div class="stats" aria-live="polite">
         <article class="stat-card"><strong id="total-count">0</strong><span class="stat-label">na minha lista</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="total-drama-count">0</strong></span><span><b>Webtoons</b><strong id="total-web-count">0</strong></span></div></article>
@@ -66,6 +66,7 @@
         <label>Status<select id="status-filter"><option value="">Todos</option><option value="completed">Concluído</option><option value="watching">Acompanhando</option><option value="planned">Quero acompanhar</option></select></label><label>Classificação<select id="favorite-filter"><option value="">Todas</option><option value="favorite">Amei</option><option value="loved">Adorei</option><option value="liked">Gostei</option><option value="dropped">Dropados</option><option value="none">Sem favoritos</option></select></label>
         <label>Ordenar<select id="sort-filter"><option value="title">Nome (A–Z)</option><option value="year-desc">Ano (mais recente)</option><option value="watched-desc">Ano de conclusão</option></select></label>
       </div>
+      <div id="add-item-panel" hidden></div>
       <div id="drama-grid" class="drama-grid" aria-live="polite"><div class="empty-state"><h3>Carregando sua lista</h3><p>Suas histórias estão a caminho.</p></div></div>
       <p id="load-message" class="load-message" role="status"></p>
     </section>
