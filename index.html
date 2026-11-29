@@ -33,7 +33,7 @@
           <span class="art-index">VOL. 01&nbsp; / &nbsp;2026</span><span class="art-vertical">A COLLECTION OF WORLDS</span>
         </div>
       </div>
-      <div class="hero-bottom"><span>DRAMAS · MANGÁS · MANHWAS · MANHUAS</span><span>SUA LISTA, DO SEU JEITO <b>✳</b></span></div>
+      <div class="hero-bottom"><span>DRAMAS · MANGÁS · WEBTOONS</span><span>SUA LISTA, DO SEU JEITO <b>✳</b></span></div>
     </section>
     <section class="collection container" id="minha-lista">
       <div class="collection-top"><div><p class="eyebrow light-eyebrow">SEU ACERVO PESSOAL</p><h2>Minha lista<span>.</span></h2><p class="section-description">Tudo o que você acompanha, já viu ou quer conhecer.</p></div>
@@ -46,11 +46,17 @@
       </div>
       <nav class="tabs format-tabs" aria-label="Filtrar por formato">
         <button class="tab active" data-view="all">Tudo <span id="tab-all-count">0</span></button>
-        <button class="tab" data-view="drama">Dramas</button>
-        <button class="tab" data-view="manga">Mangás</button>
-        <button class="tab" data-view="manhwa">Manhwas</button>
-        <button class="tab" data-view="manhua">Manhuas</button>
+        <button class="tab" data-view="drama">Dramas <span id="tab-drama-count">0</span></button>
+        <button class="tab" data-view="manga">Mangás <span id="tab-manga-count">0</span></button>
+        <button class="tab" data-view="webtoons">Webtoons <span id="tab-webtoons-count">0</span></button>
         <button class="tab" data-view="watchlist">Quero acompanhar <span id="tab-watchlist-count">0</span></button>
+      </nav>
+      <nav class="tabs subcategory-tabs" id="subcategory-tabs" aria-label="Categorias" hidden>
+        <button class="tab active" data-subview="all">Todos</button>
+        <button class="tab" data-subview="kdrama" id="sub-kdrama">K-drama</button>
+        <button class="tab" data-subview="cdrama" id="sub-cdrama">C-drama</button>
+        <button class="tab" data-subview="manhwa" id="sub-manhwa" hidden>Manhwa</button>
+        <button class="tab" data-subview="manhua" id="sub-manhua" hidden>Manhua</button>
       </nav>
       <div class="filters">
         <label>País / origem<select id="country-filter"><option value="">Todas as origens</option><option value="South Korea">Coreia do Sul</option><option value="China">China</option><option value="Japan">Japão</option><option value="Other">Outros</option></select></label>
