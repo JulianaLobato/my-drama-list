@@ -3051,7 +3051,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 154,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3060,7 +3060,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 36
+      "current_chapter": 36,
+      "chapters_source": "https://onisaga.com/title/the-problematic-prince?tab=details",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-170",
@@ -3069,7 +3071,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 71,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3078,7 +3080,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 16
+      "current_chapter": 16,
+      "chapters_source": "https://manhwaindex.com/manhua/the-queen-s-life-was-at-stake",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-171",
@@ -3087,7 +3091,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 125,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3096,7 +3100,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 16
+      "current_chapter": 16,
+      "chapters_source": "https://manhwaindex.com/manhwa/to-my-husband-s-mistress",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-172",
