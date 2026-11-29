@@ -186,3 +186,21 @@ body.detail-open{overflow:hidden}
 .drama-card .favorite-badge{top:10px;right:10px}
 .stats{flex-wrap:wrap}
 @media(max-width:650px){.stats{gap:10px}.stat-card{flex:1 1 calc(50% - 10px);margin-right:0}}
+
+
+/* Edição manual dos dados da obra pelo botão ao lado de fechar */
+.detail-actions{position:sticky;top:12px;z-index:5;float:right;display:flex;gap:8px;margin:12px 12px -42px 0}
+.detail-actions .detail-close{position:static;float:none;margin:0}
+.detail-edit-toggle{display:grid;place-items:center;width:32px;height:32px;border:1px solid rgba(255,255,255,.14);border-radius:50%;background:#79647a;color:#fff;font-size:19px;line-height:1;cursor:pointer}
+.detail-edit-toggle:hover,.detail-edit-toggle.active{background:#a18298}
+.detail-manual-editor{margin-top:22px;padding:18px;border:1px solid #ded5dc;background:#eee7eb}
+.detail-manual-editor h3{margin:0 0 14px;color:#554052;font:600 16px Manrope,sans-serif}
+.detail-manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.detail-manual-editor input,.detail-manual-editor textarea{width:100%;min-width:0;padding:10px 12px;border:1px solid #ded5dc;border-radius:3px;background:#fffdfc;color:#554052;font:500 12px "DM Sans",sans-serif}
+.detail-manual-editor textarea{resize:vertical;line-height:1.6}
+.detail-manual-editor input:focus,.detail-manual-editor textarea:focus{outline:2px solid #b99ba9;outline-offset:2px}
+.detail-summary-editor{margin-top:12px}
+.detail-manual-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:16px}
+.detail-manual-actions button{padding:10px 15px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
+.detail-manual-actions .detail-save-edit{border-color:#59465b;background:#59465b;color:#fff}
+@media(max-width:600px){.detail-manual-grid{grid-template-columns:1fr}.detail-manual-editor{padding:13px}}
