@@ -183,6 +183,6 @@ body.detail-open{overflow:hidden}
 
 /* Progresso exibido como texto simples no card; lápis abre a edição */
 .progress-text{margin:10px 0 0;color:#8d858e;font:500 10px/1.5 "DM Sans",sans-serif;letter-spacing:.1px}
-.drama-card .favorite-badge{right:48px}
+.drama-card .favorite-badge{top:10px;right:10px}
 .stats{flex-wrap:wrap}
 @media(max-width:650px){.stats{gap:10px}.stat-card{flex:1 1 calc(50% - 10px);margin-right:0}}
