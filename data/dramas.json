@@ -1971,7 +1971,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 121,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1980,7 +1980,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 87
+      "current_chapter": 87,
+      "chapters_source": "https://manhwaindex.com/manhwa/i-abdicate-my-title-of-empress",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-113",
@@ -2027,7 +2029,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 220,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2036,7 +2038,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 80
+      "current_chapter": 80,
+      "chapters_source": "https://www.webtoons.com/en/fantasy/men-of-the-harem/list?title_no=2443",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-116",
@@ -2138,7 +2142,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 271,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2147,7 +2151,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 64
+      "current_chapter": 64,
+      "chapters_source": "https://onisaga.com/title/im-the-queen-in-this-life",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-122",
@@ -2454,7 +2460,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 101,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2463,7 +2469,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 40
+      "current_chapter": 40,
+      "chapters_source": "https://upload.manhwaweb.top/manga/las-circunstancias-del-cambio-de-cuerpos/",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-139",
@@ -2472,7 +2480,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 105,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2481,7 +2489,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 37
+      "current_chapter": 37,
+      "chapters_source": "https://manhwaindex.com/manhwa/i-don-t-love-you-anymore",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-140",
@@ -2562,7 +2572,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 197,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2571,7 +2581,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 48
+      "current_chapter": 48,
+      "chapters_source": "https://mangaplus.shueisha.tv/truyen-tranh/trash-of-the-counts-family-191-en",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-145",
