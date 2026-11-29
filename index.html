@@ -3,69 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f1ed">
-  <meta name="description" content="Minha biblioteca pessoal de dramas.">
-  <title>My Drama Library</title>
+  <meta name="theme-color" content="#17151b">
+  <meta name="description" content="Miorune — sua coleção pessoal de histórias.">
+  <title>Miorune — sua coleção de histórias</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="My Drama Library - início">
-      <span class="brand-mark">✿</span>
-      <span><strong>My Drama</strong><small>LIBRARY</small></span>
-    </a>
-    <span class="header-note">um cantinho para minhas histórias favoritas</span>
+    <a class="brand" href="./" aria-label="Miorune — início"><span class="brand-symbol">m.</span><span class="brand-name">miorune</span></a>
+    <nav class="header-nav" aria-label="Navegação principal"><a class="nav-link active" href="#inicio">Início</a><a class="nav-link" href="#biblioteca">Biblioteca</a><a class="nav-link" href="#biblioteca">Minha coleção</a></nav>
+    <span class="header-caption">YOUR PERSONAL STORY COLLECTION</span>
   </header>
-
-  <main class="container">
-    <section class="hero">
-      <p class="eyebrow">MINHA COLEÇÃO PARTICULAR</p>
-      <h1>My Drama Library</h1>
-      <p class="hero-copy">Histórias que me encantaram, personagens que ficaram e novas jornadas para descobrir.</p>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy-block">
+          <p class="eyebrow"><span class="eyebrow-line"></span> UM UNIVERSO DE HISTÓRIAS</p>
+          <h1>Histórias que<br><em>ficam com você.</em></h1>
+          <p class="hero-description">Um espaço para reunir mundos, personagens e histórias que merecem ser lembrados.</p>
+          <a class="hero-link" href="#biblioteca">Explorar minha coleção <span>↗</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-glow"></div>
+          <div class="art-panel panel-back"></div><div class="art-panel panel-front"><span>MIORUNE</span><i>STORIES<br>TO KEEP</i></div>
+          <span class="art-index">VOL. 01&nbsp; / &nbsp;2026</span><span class="art-vertical">A COLLECTION OF WORLDS</span>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>DRAMAS · FILMES · LIVROS · MANGÁS</span><span>FEITA PARA GUARDAR O QUE IMPORTA <b>✳</b></span></div>
+    </section>
+    <section class="collection container" id="biblioteca">
+      <div class="collection-top"><div><p class="eyebrow light-eyebrow">SEU ACERVO PESSOAL</p><h2>Minha biblioteca<span>.</span></h2><p class="section-description">Cada história tem seu lugar.</p></div>
+        <label class="search-wrap"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar na coleção..." aria-label="Buscar na coleção"></label>
+      </div>
       <div class="stats" aria-live="polite">
         <article class="stat-card"><strong id="total-count">0</strong><span>na biblioteca</span></article>
         <article class="stat-card"><strong id="completed-count">0</strong><span>assistidos</span></article>
         <article class="stat-card"><strong id="watchlist-count">0</strong><span>quero assistir</span></article>
       </div>
-    </section>
-
-    <section class="library-section">
-      <div class="section-heading">
-        <div><p class="eyebrow">EXPLORE SUA COLEÇÃO</p><h2>Minha biblioteca</h2></div>
-        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Buscar um drama..." aria-label="Buscar um drama"></label>
-      </div>
-
       <nav class="tabs" aria-label="Seções da biblioteca">
-        <button class="tab active" data-view="all">Todos <span id="tab-all-count">0</span></button>
-        <button class="tab" data-view="kdrama">K-dramas</button>
-        <button class="tab" data-view="cdrama">C-dramas</button>
-        <button class="tab" data-view="other">Outros países</button>
-        <button class="tab" data-view="watchlist">Quero assistir <span id="tab-watchlist-count">0</span></button>
+        <button class="tab active" data-view="all">Todos <span id="tab-all-count">0</span></button><button class="tab" data-view="kdrama">K-dramas</button><button class="tab" data-view="cdrama">C-dramas</button><button class="tab" data-view="other">Outros países</button><button class="tab" data-view="watchlist">Quero assistir <span id="tab-watchlist-count">0</span></button>
       </nav>
-
       <div class="filters">
-        <label>País
-          <select id="country-filter"><option value="">Todos os países</option><option value="South Korea">Coreia do Sul</option><option value="China">China</option><option value="Other">Outros</option></select>
-        </label>
-        <label>Status
-          <select id="status-filter"><option value="">Todos</option><option value="completed">Concluído</option><option value="watching">Assistindo</option><option value="planned">Quero assistir</option></select>
-        </label>
-        <label>Ordenar
-          <select id="sort-filter"><option value="title">Nome (A–Z)</option><option value="year-desc">Ano (mais recente)</option><option value="watched-desc">Ano assistido</option></select>
-        </label>
+        <label>País<select id="country-filter"><option value="">Todos os países</option><option value="South Korea">Coreia do Sul</option><option value="China">China</option><option value="Other">Outros</option></select></label>
+        <label>Status<select id="status-filter"><option value="">Todos</option><option value="completed">Concluído</option><option value="watching">Assistindo</option><option value="planned">Quero assistir</option></select></label>
+        <label>Ordenar<select id="sort-filter"><option value="title">Nome (A–Z)</option><option value="year-desc">Ano (mais recente)</option><option value="watched-desc">Ano assistido</option></select></label>
       </div>
-
-      <div id="drama-grid" class="drama-grid" aria-live="polite">
-        <div class="empty-state"><span>✿</span><h3>Sua biblioteca está começando</h3><p>Em breve seus dramas aparecerão aqui.</p></div>
-      </div>
+      <div id="drama-grid" class="drama-grid" aria-live="polite"><div class="empty-state"><h3>Carregando sua coleção</h3><p>Suas histórias estão a caminho.</p></div></div>
       <p id="load-message" class="load-message" role="status"></p>
     </section>
   </main>
-
-  <footer><span>Feito com carinho para guardar boas histórias.</span><span>MY DRAMA LIBRARY · <span id="current-year"></span></span></footer>
+  <footer><a class="footer-brand" href="./">miorune<span>.</span></a><span>YOUR PERSONAL STORY COLLECTION</span><span>© <span id="current-year"></span> MIORUNE</span></footer>
 </body>
 </html>
