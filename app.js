@@ -60,13 +60,20 @@ function detailEditMarkup(item){
  const fields=[["title","Título principal",item.title,"text"],["title_pt","Título em português",item.title_pt||"","text"],["title_pt2","Título alternativo em português",item.title_pt2||"","text"],["year","Ano",item.year??"","number"],["country","País / origem",item.country||"","text"],["episodes","Total de episódios",item.episodes??"","number"],["chapters","Total de capítulos",item.chapters??"","number"],["cast","Elenco / autor",castValue,"text"],["cover","URL da capa",item.cover||"","url"]];
  return '<form class="detail-manual-editor" id="detail-manual-editor"><h3>Editar informações da obra</h3><div class="detail-manual-grid">'+fields.map(([name,label,value,type])=>'<label class="detail-field"><span>'+label+'</span><input type="'+type+'" name="'+name+'" value="'+escapeHtml(value)+'" '+(type==="number"?'min="0" step="1"':'')+'></label>').join("")+'</div><label class="detail-field detail-summary-editor"><span>Resumo</span><textarea name="summary" rows="4">'+escapeHtml(item.summary||"")+'</textarea></label><div class="detail-manual-actions"><button type="button" class="detail-cancel-edit">Cancelar</button><button type="submit" class="detail-save-edit">Salvar alterações</button></div></form>';
 }
-$("detail-edit-toggle").addEventListener("click",()=>{
- const copy=document.querySelector(".detail-copy");if(!copy)return;
+$("detail-edit-toggle").onclick=()=>{
+ const button=$("detail-edit-toggle");
+ const content=$("detail-content");
+ const copy=content&&content.querySelector(".detail-copy");
+ const item=window.__mioruneCurrentItem;
+ if(!copy||!item){console.warn("Miorune: obra ou painel de edição não encontrado.");return;}
  const existing=copy.querySelector(".detail-manual-editor");
- if(existing){existing.remove();$("detail-edit-toggle").classList.remove("active");return;}
- copy.insertAdjacentHTML("beforeend",detailEditMarkup(window.__mioruneCurrentItem));
- $("detail-edit-toggle").classList.add("active");
-});
+ if(existing){existing.remove();button.classList.remove("active");button.setAttribute("aria-expanded","false");return;}
+ copy.insertAdjacentHTML("beforeend",detailEditMarkup(item));
+ button.classList.add("active");
+ button.setAttribute("aria-expanded","true");
+ const editor=copy.querySelector(".detail-manual-editor");
+ if(editor){editor.scrollIntoView({behavior:"smooth",block:"nearest"});editor.querySelector("input")?.focus();}
+};
 $("detail-content").addEventListener("click",event=>{
  if(event.target.closest(".detail-cancel-edit")){document.querySelector(".detail-manual-editor")?.remove();$("detail-edit-toggle").classList.remove("active");}
 });
