@@ -5,7 +5,7 @@
     {
       "id": "watched-01",
       "title": "Love Between Fairy and Devil",
-      "title_pt": "",
+      "title_pt": "Amor Entre Fada e Demônio",
       "country": "China",
       "year": 2022,
       "episodes": 36,
@@ -16,10 +16,11 @@
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://image.tmdb.org/t/p/original/jyDM44LDvwNdU1OykeW8z6lN44M.jpg",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma pequena fada acidentalmente liberta o temido Senhor Demônio, e um vínculo mágico inesperado transforma rivalidade em amor."
     },
     {
       "id": "watched-02",
@@ -35,7 +36,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma jovem açougueira e um nobre em busca de vingança fingem se casar, mas o amor os leva a lutar lado a lado em meio à guerra."
     },
     {
       "id": "watched-03",
@@ -67,7 +69,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Traída pelo imperador, a imperatriz Navier aceita o divórcio com uma condição: poder se casar com o príncipe do reino rival."
     },
     {
       "id": "watched-05",
@@ -123,7 +126,7 @@
     {
       "id": "watched-08",
       "title": "The Last Immortal",
-      "title_pt": "",
+      "title_pt": "O Último Imortal",
       "country": "China",
       "year": 2023,
       "episodes": 40,
@@ -137,7 +140,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma criatura espiritual e o filho de um deus partem em uma jornada para recuperar uma essência imortal e restaurar a paz."
     },
     {
       "id": "watched-09",
@@ -190,7 +194,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Em meio a uma rebelião que ameaça seu reino, uma princesa pede ajuda a um príncipe poderoso, cujo preço é o amor dela."
     },
     {
       "id": "watched-12",
@@ -206,7 +211,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma flor ganha forma humana e se apaixona por um deus; juntos, atravessam diferentes vidas em busca de um destino compartilhado."
     },
     {
       "id": "watched-13",
@@ -444,12 +450,13 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "kdrama"
+      "category": "kdrama",
+      "summary": "Um herdeiro arrogante de um hotel se aproxima de uma funcionária conhecida por seu sorriso e dedicação."
     },
     {
       "id": "watched-26",
       "title": "True Beauty",
-      "title_pt": "",
+      "title_pt": "Beleza Verdadeira",
       "country": "South Korea",
       "year": 2020,
       "episodes": 16,
@@ -464,7 +471,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "kdrama"
+      "category": "kdrama",
+      "summary": "Após sofrer bullying pela aparência, uma estudante aprende maquiagem e vive um novo começo entre romance, amizade e inseguranças."
     },
     {
       "id": "watched-27",
@@ -502,7 +510,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "kdrama"
+      "category": "kdrama",
+      "summary": "Uma jovem feiticeira troca de corpo com um guerreiro e acaba envolvida em segredos, magia proibida e destinos entrelaçados."
     },
     {
       "id": "watched-29",
@@ -521,7 +530,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma fada e um deus destinado a se tornar imortal enfrentam provações, sacrifícios e amores que desafiam o destino."
     },
     {
       "id": "watched-30",
