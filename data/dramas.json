@@ -5446,6 +5446,31 @@
       "rating": null,
       "format": "manhua",
       "current_chapter": null
+    },
+    {
+      "id": "planned-01",
+      "title": "Blossom in Darkness",
+      "title_pt": "Florescer na Escuridão",
+      "title_pt2": "",
+      "country": "China",
+      "year": 2026,
+      "episodes": 30,
+      "current_episode": 1,
+      "cast": [
+        "Li Hongyi",
+        "Sun Zhenni",
+        "Zhao Zhaoyi",
+        "Zhang Kangle",
+        "Ma Wenyuan",
+        "Bai Shu"
+      ],
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "drama",
+      "category": "cdrama"
     }
   ],
   "structure": {
