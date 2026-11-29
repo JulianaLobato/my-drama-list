@@ -39,19 +39,24 @@
     },
     {
       "id": "watched-03",
-      "title": "Amor disfarçado",
-      "title_pt": "",
-      "country": "China",
-      "year": null,
-      "episodes": 10,
-      "cast": [],
+      "title": "Love in Disguise",
+      "title_pt": "Amor disfarçado",
+      "country": "South Korea",
+      "year": 2026,
+      "episodes": 12,
+      "cast": [
+        "Yim Si-wan",
+        "Seol In-ah",
+        "Kim Jung-hyun",
+        "Yeonwoo"
+      ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "kdrama"
     },
     {
       "id": "watched-04",
