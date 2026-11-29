@@ -1739,7 +1739,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 140,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1748,7 +1748,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 129
+      "current_chapter": 129,
+      "chapters_source": "https://onisaga.com/title/your-majesty-please-spare-me-this-time",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-101",
@@ -1833,7 +1835,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 125,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1842,7 +1844,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 95
+      "current_chapter": 95,
+      "chapters_source": "https://originrealm.org/series/18958-the-villainess-turns-the-hourglass",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-106",
@@ -1851,7 +1855,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 163,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1860,7 +1864,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 94
+      "current_chapter": 94,
+      "chapters_source": "https://valirscans.org/series/comic/actually-i-was-the-real-one",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-107",
@@ -1869,7 +1875,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 207,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1878,7 +1884,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 94
+      "current_chapter": 94,
+      "chapters_source": "https://manhwaindex.com/manhwa/daughter-of-the-archmage",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-108",
@@ -1887,7 +1895,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 144,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -1896,7 +1904,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 92
+      "current_chapter": 92,
+      "chapters_source": "https://onisaga.com/title/elixir-of-the-sun",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-109",
