@@ -231,7 +231,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma guerreira enviada à força para um casamento político cai no mundo mortal e cruza o caminho de um homem que mudará seu destino."
     },
     {
       "id": "watched-14",
@@ -323,7 +324,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Após ser traída pela própria família, He Yan assume uma nova identidade e se disfarça de homem para entrar no exército e recuperar seu lugar."
     },
     {
       "id": "watched-19",
@@ -612,7 +614,7 @@
     {
       "id": "watched-34",
       "title": "Romance is a Bonus Book",
-      "title_pt": "",
+      "title_pt": "Romance é um Capítulo à Parte",
       "country": "South Korea",
       "year": 2019,
       "episodes": 16,
@@ -626,7 +628,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "kdrama"
+      "category": "kdrama",
+      "summary": "Uma mãe solo tenta reconstruir a carreira em uma editora, enquanto reencontra o amigo de infância que se tornou um renomado escritor."
     },
     {
       "id": "watched-35",
@@ -846,7 +849,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "kdrama"
+      "category": "kdrama",
+      "summary": "Uma dona de hotel amaldiçoada há mil anos conhece o novo gerente do Hotel del Luna, hospedagem destinada às almas antes de partirem."
     },
     {
       "id": "watched-47",
@@ -1095,7 +1099,7 @@
     {
       "id": "watched-60",
       "title": "The Romance of Tiger and Rose",
-      "title_pt": "",
+      "title_pt": "O Tigre Fareja a Rosa",
       "country": "China",
       "year": 2020,
       "episodes": 24,
@@ -1109,7 +1113,8 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "summary": "Uma roteirista é transportada para dentro do próprio roteiro e precisa sobreviver como uma princesa temida, mudando a história e encontrando o amor."
     },
     {
       "id": "watched-61",
