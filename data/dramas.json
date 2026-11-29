@@ -98,14 +98,14 @@
       "year": 2019,
       "episodes": 40,
       "cast": [
-        "Zhao Lusi",
         "Li Hongyi",
+        "Zhao Lusi",
         "Wu Junyu"
       ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://subtitledreams.com/wp-content/uploads/2024/08/lovebetterposter.jpg",
       "rating": null,
       "format": "drama",
       "category": "cdrama"
@@ -503,12 +503,14 @@
       "episodes": 20,
       "cast": [
         "Lee Jae-wook",
-        "Jung So-min"
+        "Jung So-min",
+        "Hwang Min-hyun",
+        "Shin Seung-ho"
       ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://kdramabingo.org/site/usermedia/image/7/large/alchemy_of_souls-p1.jpg",
       "rating": null,
       "format": "drama",
       "category": "kdrama"
@@ -632,13 +634,18 @@
       "title": "Once Upon a Time in Lingjian Mountain",
       "title_pt": "Era uma vez na montanha",
       "country": "China",
-      "year": null,
-      "episodes": null,
-      "cast": [],
+      "year": 2019,
+      "episodes": 37,
+      "cast": [
+        "Xu Kai",
+        "Sandrine Pinna",
+        "Zhu Yuanbing",
+        "Gao Yuer"
+      ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://image.tmdb.org/t/p/original/pjybBoxfCwAdoHgMxDqhtqjuDi.jpg",
       "rating": null,
       "format": "drama",
       "category": "cdrama"
@@ -653,12 +660,13 @@
       "cast": [
         "Yang Zi",
         "Deng Lun",
-        "Luo Yunxi"
+        "Luo Yunxi",
+        "Wang Yifei"
       ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://image.tmdb.org/t/p/original/4kyzSnKzlwq4d0gHaxsZbINWtmq.jpg",
       "rating": null,
       "format": "drama",
       "category": "cdrama"
@@ -672,12 +680,14 @@
       "episodes": 58,
       "cast": [
         "Yang Mi",
-        "Mark Chao"
+        "Mark Chao",
+        "Dilraba Dilmurat",
+        "Vengo Gao"
       ],
       "watched_year": null,
       "status": "completed",
       "list": "library",
-      "cover": "",
+      "cover": "https://image.tmdb.org/t/p/original/ffXd3hwRubnBUBuaI3qbxYP091c.jpg",
       "rating": null,
       "format": "drama",
       "category": "cdrama"
