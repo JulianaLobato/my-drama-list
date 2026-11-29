@@ -2837,7 +2837,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 129,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2846,7 +2846,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 26
+      "current_chapter": 26,
+      "chapters_source": "https://onisaga.com/title/the-tyrant-wants-to-live-a-virtuous-life?chapters=all",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-159",
@@ -2855,7 +2857,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 102,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2864,7 +2866,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 29
+      "current_chapter": 29,
+      "chapters_source": "https://manhwaindex.com/manhwa/who-stole-the-empress",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-160",
@@ -2909,7 +2913,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 146,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2918,7 +2922,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 48
+      "current_chapter": 48,
+      "chapters_source": "https://manhwaindex.com/manhwa/side-characters-deserve-love-too",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-163",
