@@ -1,5 +1,6 @@
 const state={items:[],view:"drama",subview:"all",search:"",country:"",status:"",sort:"title",format:""};const $=id=>document.getElementById(id);
-const PROGRESS_KEY="miorune-drama-progress-v1";const CHAPTER_PROGRESS_KEY="miorune-webtoon-chapter-progress-v1";const STATUS_KEY="miorune-status-overrides-v1";const FAVORITE_KEY="miorune-favorite-levels-v1";
+const ITEM_EDITS_KEY="miorune-item-edits-v1";const PROGRESS_KEY="miorune-drama-progress-v1";const CHAPTER_PROGRESS_KEY="miorune-webtoon-chapter-progress-v1";const STATUS_KEY="miorune-status-overrides-v1";const FAVORITE_KEY="miorune-favorite-levels-v1";
+function readItemEdits(){try{return JSON.parse(localStorage.getItem(ITEM_EDITS_KEY)||"{}")}catch{return {}}}
 function readStatuses(){try{return JSON.parse(localStorage.getItem(STATUS_KEY)||"{}")}catch{return {}}}
 function effectiveStatus(x){return readStatuses()[progressId(x)]??x.status??"planned"}
 function readFavorites(){try{return JSON.parse(localStorage.getItem(FAVORITE_KEY)||"{}")}catch{return {}}}
@@ -37,17 +38,47 @@ $("drama-grid").addEventListener("click",event=>{
  if(event.target.closest("select,input,textarea,label,a"))return;
  const card=event.target.closest(".drama-card[data-detail-id]");if(!card)return;
  const item=state.items.find(x=>x.id===card.dataset.detailId);if(!item)return;
- const cast=(item.cast||[]).join(", ");
+ window.__mioruneCurrentItem=item;const cast=(item.cast||[]).join(", ");
  const poster=item.cover?'<div class="detail-poster"><img src="'+escapeHtml(item.cover)+'" alt="Cartaz de '+escapeHtml(item.title)+'" loading="eager" decoding="async"></div>':'<div class="detail-poster detail-poster-empty"><span>'+escapeHtml(item.title)+'</span></div>';
  const facts=[item.year,item.country,item.episodes?item.episodes+" episódios":null].filter(Boolean).map(escapeHtml).join(" · ");
  $("detail-content").innerHTML='<div class="detail-layout">'+poster+'<div class="detail-copy"><p class="eyebrow">DETALHES DA OBRA</p><h2>'+escapeHtml(item.title)+'</h2>'+(item.title_pt?'<p class="detail-subtitle">'+escapeHtml(item.title_pt)+'</p>':'')+'<p class="detail-facts">'+facts+'</p><p class="detail-cast"><strong>Elenco principal</strong><br>'+escapeHtml(cast||"Não informado")+'</p><div class="detail-summary"><h3>Resumo</h3><p>'+escapeHtml(item.summary||"Resumo ainda não cadastrado para esta obra.")+'</p></div><section class="detail-editors" aria-label="Editar obra"><h3>Minha organização</h3>'+(item.format==="drama"?'<label class="detail-field detail-episode-field"><span>'+(effectiveStatus(item)==="completed"?"Episódios concluídos":"Episódio atual")+'</span><input class="detail-episode-input" type="number" min="0" '+(item.episodes?'max="'+Number(item.episodes)+'"':"")+' step="1" inputmode="numeric" data-progress-id="'+escapeHtml(progressId(item))+'" value="'+escapeHtml(progressValue(item))+'" placeholder="—" aria-label="Progresso de '+escapeHtml(item.title)+'"></label>':"")+(isWebtoon(item)?chapterEditorMarkup(item):"")+'<label class="detail-field"><span>Status</span><select class="status-select" data-status-id="'+escapeHtml(progressId(item))+'" aria-label="Status de '+escapeHtml(item.title)+'"><option value="planned" '+(effectiveStatus(item)==="planned"?"selected":"")+' >Quero acompanhar</option><option value="watching" '+(effectiveStatus(item)==="watching"?"selected":"")+' >'+(item.format==="drama"?"Assistindo":"Lendo")+'</option><option value="completed" '+(effectiveStatus(item)==="completed"?"selected":"")+' >Concluído</option></select></label><label class="detail-field"><span>Favorito</span><select class="favorite-select" data-favorite-id="'+escapeHtml(progressId(item))+'" aria-label="Favorito de '+escapeHtml(item.title)+'"><option value="favorite" '+(effectiveFavorite(item)==="favorite"?"selected":"")+' >Amei</option><option value="loved" '+(effectiveFavorite(item)==="loved"?"selected":"")+' >Adorei</option><option value="liked" '+(effectiveFavorite(item)==="liked"?"selected":"")+' >Gostei</option><option value="dropped" '+(effectiveFavorite(item)==="dropped"?"selected":"")+' >Dropados</option><option value="" '+(!effectiveFavorite(item)?"selected":"")+' >Sem favoritos</option></select></label></section></div></div>';
  $("detail-modal").hidden=false;document.body.classList.add("detail-open");$("detail-close").focus();
 });
-function closeDetail(){$("detail-modal").hidden=true;document.body.classList.remove("detail-open");$("detail-content").innerHTML="";}
+
+function detailEditMarkup(item){
+ const castValue=Array.isArray(item.cast)?item.cast.join(", "):(item.author||"");
+ const fields=[["title","Título principal",item.title,"text"],["title_pt","Título em português",item.title_pt||"","text"],["year","Ano",item.year??"","number"],["country","País / origem",item.country||"","text"],["episodes","Total de episódios",item.episodes??"","number"],["chapters","Total de capítulos",item.chapters??"","number"],["cast","Elenco / autor",castValue,"text"],["cover","URL da capa",item.cover||"","url"]];
+ return '<form class="detail-manual-editor" id="detail-manual-editor"><h3>Editar informações da obra</h3><div class="detail-manual-grid">'+fields.map(([name,label,value,type])=>'<label class="detail-field"><span>'+label+'</span><input type="'+type+'" name="'+name+'" value="'+escapeHtml(value)+'" '+(type==="number"?'min="0" step="1"':'')+'></label>').join("")+'</div><label class="detail-field detail-summary-editor"><span>Resumo</span><textarea name="summary" rows="4">'+escapeHtml(item.summary||"")+'</textarea></label><div class="detail-manual-actions"><button type="button" class="detail-cancel-edit">Cancelar</button><button type="submit" class="detail-save-edit">Salvar alterações</button></div></form>';
+}
+$("detail-edit-toggle").addEventListener("click",()=>{
+ const copy=$(".detail-copy");if(!copy)return;
+ const existing=copy.querySelector(".detail-manual-editor");
+ if(existing){existing.remove();$("detail-edit-toggle").classList.remove("active");return;}
+ copy.insertAdjacentHTML("beforeend",detailEditMarkup(window.__mioruneCurrentItem));
+ $("detail-edit-toggle").classList.add("active");
+});
+$("detail-content").addEventListener("click",event=>{
+ if(event.target.closest(".detail-cancel-edit")){$(".detail-manual-editor")?.remove();$("detail-edit-toggle").classList.remove("active");}
+});
+$("detail-content").addEventListener("submit",event=>{
+ if(event.target.id!=="detail-manual-editor")return;
+ event.preventDefault();
+ const form=event.target,item=window.__mioruneCurrentItem;if(!item)return;
+ const data=new FormData(form),edits=readItemEdits(),updated={...item};
+ for(const key of ["title","title_pt","country","cover","summary"])updated[key]=String(data.get(key)||"").trim();
+ for(const key of ["year","episodes","chapters"]){const value=String(data.get(key)||"").trim();updated[key]=value===""?"":Number(value);}
+ const cast=String(data.get("cast")||"").split(",").map(v=>v.trim()).filter(Boolean);
+ if(["manga","manhwa","manhua"].includes(updated.format))updated.author=cast.join(", ");else updated.cast=cast;
+ edits[item.id]={...edits[item.id],...updated};
+ try{localStorage.setItem(ITEM_EDITS_KEY,JSON.stringify(edits));const index=state.items.findIndex(x=>x.id===item.id);if(index>=0)state.items[index]=updated;render();closeDetail();$("load-message").textContent="Informações da obra atualizadas neste navegador.";}
+ catch(error){$("load-message").textContent="Não foi possível salvar as alterações neste navegador.";}
+});
+
+function closeDetail(){$("detail-modal").hidden=true;document.body.classList.remove("detail-open");$("detail-content").innerHTML="";$("detail-edit-toggle").classList.remove("active");window.__mioruneCurrentItem=null;}
 $("detail-close").addEventListener("click",closeDetail);
 $("detail-modal").addEventListener("click",event=>{if(event.target===$("detail-modal"))closeDetail();});
 document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!$("detail-modal").hidden)closeDetail();});
 document.querySelectorAll(".format-tabs [data-view]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".format-tabs [data-view]").forEach(t=>t.classList.remove("active"));b.classList.add("active");state.view=b.dataset.view;state.subview="all";updateSubcategories();render()}));
 document.querySelectorAll(".subcategory-tabs [data-subview]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".subcategory-tabs [data-subview]").forEach(t=>t.classList.remove("active"));b.classList.add("active");state.subview=b.dataset.subview;render()}));
 $("format-filter").addEventListener("change",e=>{state.format=e.target.value;render()});$("search-input").addEventListener("input",e=>{state.search=e.target.value;render()});$("country-filter").addEventListener("change",e=>{state.country=e.target.value;render()});$("status-filter").addEventListener("change",e=>{state.status=e.target.value;render()});$("favorite-filter").addEventListener("change",()=>render());$("sort-filter").addEventListener("change",e=>{state.sort=e.target.value;render()});$("current-year").textContent=new Date().getFullYear();
-async function loadItems(){try{const r=await fetch("./data/dramas.json",{cache:"no-store"});if(!r.ok)throw Error("load");const d=await r.json();state.items=Array.isArray(d.items)?d.items:(d.dramas||[]).map(x=>({...x,format:x.format||"drama"}));$("load-message").textContent="";updateSubcategories();render()}catch(e){$("load-message").textContent="Não foi possível carregar sua lista. Atualize a página ou tente novamente mais tarde.";console.error(e)}}loadItems();
+async function loadItems(){try{const r=await fetch("./data/dramas.json",{cache:"no-store"});if(!r.ok)throw Error("load");const d=await r.json();const rawItems=Array.isArray(d.items)?d.items:(d.dramas||[]).map(x=>({...x,format:x.format||"drama"}));const edits=readItemEdits();state.items=rawItems.map(x=>({...x,...(edits[x.id]||{})}));$("load-message").textContent="";updateSubcategories();render()}catch(e){$("load-message").textContent="Não foi possível carregar sua lista. Atualize a página ou tente novamente mais tarde.";console.error(e)}}loadItems();
