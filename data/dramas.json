@@ -2647,7 +2647,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 98,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2656,7 +2656,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 27
+      "current_chapter": 27,
+      "chapters_source": "https://onisaga.com/title/the-villainess-becomes-a-mom?tab=details",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-149",
@@ -2704,7 +2706,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 112,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2713,7 +2715,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": 38
+      "current_chapter": 38,
+      "chapters_source": "https://hwa.so/series/i-tamed-my-ex-husbands-mad-dog",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-152",
@@ -3912,7 +3916,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 81,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3921,7 +3925,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": null
+      "current_chapter": null,
+      "chapters_source": "https://manhwaindex.com/manhwa/the-runaway-lead-lives-next-door",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-218",
@@ -5257,7 +5263,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": null,
+      "chapters": 152,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -5266,7 +5272,9 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "current_chapter": null
+      "current_chapter": null,
+      "chapters_source": "https://manhwaindex.com/manhwa/crazy-like-a-fox",
+      "chapters_checked_at": "2026-11-29"
     },
     {
       "id": "webtoon-292",
