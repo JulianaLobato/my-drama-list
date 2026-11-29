@@ -4,7 +4,7 @@ function readStatuses(){try{return JSON.parse(localStorage.getItem(STATUS_KEY)||
 function effectiveStatus(x){return readStatuses()[progressId(x)]??x.status??"planned"}
 function readFavorites(){try{return JSON.parse(localStorage.getItem(FAVORITE_KEY)||"{}")}catch{return {}}}
 function effectiveFavorite(x){return readFavorites()[progressId(x)]||(effectiveStatus(x)==="dropped"?"dropped":"")}
-function favoriteIcon(x){return ({favorite:"♥",loved:"✦",liked:"♡",dropped:"💔","":"◇"})[effectiveFavorite(x)]||"◇"}
+function favoriteIcon(x){return ({favorite:"❦",loved:"✦",liked:"✓",dropped:"💔","":"◇"})[effectiveFavorite(x)]||"◇"}
 function favoriteClass(x){return effectiveFavorite(x)||"none"}
 function favoriteName(x){return ({favorite:"Amei",loved:"Adorei",liked:"Gostei",dropped:"Dropados","":"Sem favoritos"})[effectiveFavorite(x)]||"Sem favoritos"}
 function readProgress(){try{return JSON.parse(localStorage.getItem(PROGRESS_KEY)||"{}")}catch{return {}}}
