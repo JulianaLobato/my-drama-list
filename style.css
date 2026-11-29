@@ -61,3 +61,46 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:15px;pa
 .platforms-note{margin:22px 0 0;color:#8c858d;font-size:9px;line-height:1.6}
 @media(max-width:700px){.platforms-section{padding:48px 0 58px}.platform-group{grid-template-columns:1fr;gap:16px;padding:22px 0}.platform-grid{grid-template-columns:1fr 1fr}.platform-card{gap:9px;padding:11px 9px}.platform-card small{font-size:8px}.platform-mark{flex-basis:30px;height:30px}}
 @media(max-width:390px){.platform-grid{grid-template-columns:1fr}}
+
+/* Redesign editorial do catálogo de plataformas */
+.platforms-section{position:relative;overflow:hidden;padding:0 0 86px;background:#f0ebed;border-top:1px solid #e3dce1}
+.platforms-hero{position:relative;display:grid;grid-template-columns:1fr 320px;align-items:center;min-height:330px;margin-bottom:62px;padding:48px 7%;overflow:hidden;background:radial-gradient(ellipse at 78% 42%,rgba(169,131,158,.28),transparent 34%),linear-gradient(115deg,#211c26,#342838 58%,#4c394b);color:#f7f1f5}
+.platforms-intro{position:relative;z-index:1;max-width:510px}
+.platforms-intro .eyebrow{color:#c9b6c7;margin-bottom:18px}
+.platforms-intro h2{margin:0;font:500 clamp(34px,4.8vw,55px)/1.08 Manrope,sans-serif;letter-spacing:-2.5px}
+.platforms-intro h2 em{color:#c7aebe;font-style:normal;font-weight:400}
+.platforms-intro>p:last-child{max-width:390px;margin:17px 0 0;color:#c1b5c2;font-size:12px;line-height:1.8}
+.platforms-art{position:relative;display:grid;place-items:center;min-height:230px}
+.platforms-art .art-orbit-a,.platforms-art .art-orbit-b{position:absolute;border:1px solid rgba(221,195,215,.3);border-radius:50%}
+.platforms-art .art-orbit-a{width:250px;height:140px;transform:rotate(-30deg)}
+.platforms-art .art-orbit-b{width:190px;height:210px;transform:rotate(35deg)}
+.platforms-art .art-book{position:relative;display:grid;place-items:center;width:105px;height:145px;transform:rotate(-8deg);border:1px solid rgba(255,255,255,.42);background:linear-gradient(145deg,#9b7896,#58445f 70%,#342b3b);box-shadow:18px 20px 45px rgba(0,0,0,.24);color:#f8eff6;font:700 35px Manrope,sans-serif}
+.platforms-art .art-book:after{position:absolute;inset:8px;border:1px solid rgba(255,255,255,.2);content:""}
+.platforms-art .art-star{position:absolute;top:10px;right:26px;color:#d5bdcf;font-size:28px}
+.platforms-art small{position:absolute;bottom:0;color:#b7a6b7;font-size:7px;letter-spacing:2.2px}
+.platforms-index{position:absolute;right:25px;top:22px;color:#a997aa;font-size:7px;line-height:1.7;letter-spacing:1.7px;text-align:right}
+.platforms-section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:18px}
+.platforms-section-heading h2{margin:7px 0 0;color:#28232b;font:600 29px Manrope,sans-serif;letter-spacing:-1.3px}
+.platforms-section-heading h2 span{color:#9b7c91}
+.platforms-total{padding:7px 10px;border:1px solid #d9cdd6;color:#8d7789;font-size:8px;letter-spacing:1.5px}
+.platform-group{grid-template-columns:210px 1fr;gap:32px;padding:30px 0;border-top:1px solid #ded5dc}
+.platform-group-title{display:flex;align-items:flex-start;gap:14px}
+.platform-number{color:#b19aaa;font:400 26px Manrope,sans-serif;line-height:1}
+.platform-group-title h3{margin:7px 0 8px;color:#2d2730;font:600 25px Manrope,sans-serif;letter-spacing:-1px}
+.platform-group-title p{max-width:180px;margin:0;color:#918691;font-size:10px;line-height:1.7}
+.platform-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.platform-card{position:relative;min-height:83px;gap:11px;padding:13px 12px;border:1px solid #e2d9df;border-radius:5px;background:#fffdfc;box-shadow:0 3px 12px rgba(42,30,43,.025);transition:transform .2s,border-color .2s,box-shadow .2s}
+.platform-card:hover{transform:translateY(-3px);border-color:#b99eaf;box-shadow:0 12px 24px rgba(42,30,43,.08)}
+.platform-mark{position:relative;flex-basis:39px;height:39px;border-radius:11px;background:#eee8ee;color:#5d4b60;font-size:13px}
+.platform-mark:after{position:absolute;inset:4px;border:1px solid rgba(95,70,96,.12);border-radius:8px;content:""}
+.mark-netflix{background:#f7e8e9;color:#b52b3b}.mark-viki{background:#e8eafa;color:#535a9a}.mark-iqiyi{background:#e8f1e9;color:#3f805a}.mark-wetv{background:#e7f0ee;color:#387c6d}.mark-kocowa{background:#f0e9f3;color:#79517f}.mark-viu{background:#f6e9e9;color:#9c4751}
+.mark-webtoon{background:#e6f1e9;color:#33815a}.mark-mplus{background:#f5e9e9;color:#a54b4b}.mark-tapas{background:#f5ece5;color:#9a6749}.mark-tappytoon{background:#f0e8f0;color:#8c6389}.mark-manta{background:#e8edf3;color:#59718f}.mark-lezhin{background:#f5e9ef;color:#a45c80}.mark-comikey{background:#e9edf2;color:#526b8a}.mark-mangatoon{background:#f2e9e5;color:#a46b50}
+.platform-card-copy{display:grid;gap:5px;min-width:0}
+.platform-card strong{color:#302a32;font:700 11px Manrope,sans-serif}
+.platform-card small{overflow:hidden;color:#918892;font-size:8px;line-height:1.4;text-overflow:ellipsis;white-space:nowrap}
+.platform-arrow{align-self:flex-start;margin-left:auto;color:#9c8195;font-size:14px}
+.platforms-note{display:flex;align-items:center;gap:9px;margin:25px 0 0;padding:13px 15px;border:1px solid #e1d8df;background:rgba(255,253,252,.6);color:#8b818c;font-size:9px}
+.platforms-note span{color:#a18298;font-size:14px}
+@media(max-width:850px){.platforms-hero{grid-template-columns:1fr 230px;padding:40px 5%}.platform-group{grid-template-columns:175px 1fr;gap:20px}.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.platforms-section{padding-bottom:58px}.platforms-hero{grid-template-columns:1fr;min-height:0;margin-bottom:42px;padding:38px 25px 22px}.platforms-intro h2{font-size:38px}.platforms-art{min-height:180px}.platforms-art .art-book{width:78px;height:108px;font-size:29px}.platforms-art .art-orbit-a{width:205px;height:110px}.platforms-art .art-orbit-b{width:160px;height:160px}.platforms-index{right:14px;top:13px}.platforms-section-heading h2{font-size:25px}.platforms-total{font-size:7px;padding:6px 7px}.platform-group{grid-template-columns:1fr;gap:17px;padding:23px 0}.platform-group-title{gap:12px}.platform-group-title p{max-width:260px}.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.platform-card{min-height:76px;padding:10px 8px;gap:8px}.platform-mark{flex-basis:33px;height:33px;border-radius:9px;font-size:11px}.platform-card strong{font-size:10px}.platform-card small{font-size:7px}.platforms-note{align-items:flex-start;line-height:1.6}}
+@media(max-width:370px){.platform-grid{grid-template-columns:1fr}.platform-card{min-height:68px}.platform-card small{font-size:8px}}
