@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
-  <script src="app.js?v=22" defer></script>
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="app.js?v=23" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -40,9 +40,9 @@
         <label class="search-wrap"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar na minha lista..." aria-label="Buscar na minha lista"></label>
       </div>
       <div class="stats" aria-live="polite">
-        <article class="stat-card"><strong id="total-count">0</strong><span>na minha lista</span></article>
-        <article class="stat-card"><strong id="completed-count">0</strong><span>concluídos</span></article>
-        <article class="stat-card"><strong id="watchlist-count">0</strong><span>quero acompanhar</span></article>
+        <article class="stat-card"><strong id="total-count">0</strong><span class="stat-label">na minha lista</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="total-drama-count">0</strong></span><span><b>Webtoons</b><strong id="total-web-count">0</strong></span></div></article>
+        <article class="stat-card"><strong id="completed-count">0</strong><span class="stat-label">concluídos</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="completed-drama-count">0</strong></span><span><b>Webtoons</b><strong id="completed-web-count">0</strong></span></div></article>
+        <article class="stat-card"><strong id="watchlist-count">0</strong><span class="stat-label">quero acompanhar</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="watchlist-drama-count">0</strong></span><span><b>Webtoons</b><strong id="watchlist-web-count">0</strong></span></div></article>
       </div>
       <nav class="tabs format-tabs" aria-label="Filtrar por formato">
         <button class="tab active" data-view="all">Tudo <span id="tab-all-count">0</span></button>
