@@ -1723,7 +1723,7 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhua"
     },
     {
       "id": "webtoon-100",
@@ -4938,7 +4938,7 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manga"
     },
     {
       "id": "webtoon-287",
@@ -5143,6 +5143,23 @@
       "cover": "",
       "rating": null,
       "format": "manhwa"
+    },
+    {
+      "id": "webtoon-299",
+      "title": "Shen Yi Di Nu",
+      "title_pt": "",
+      "country": "China",
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhua"
     }
   ],
   "structure": {
