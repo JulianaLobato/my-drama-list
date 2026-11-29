@@ -1647,364 +1647,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 147,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-096",
-      "title": "The Princess Is Evil",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 131,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-097",
-      "title": "Once Again, Into the Light",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 114,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-098",
-      "title": "A bebê esquilo é boa em tudo",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 100,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-099",
-      "title": "Peerless Alchemist",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 118,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhua"
-    },
-    {
-      "id": "webtoon-100",
-      "title": "Your Majesty, Please Don't Kill Me Again",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 129,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-101",
-      "title": "Just Leave Me Be",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 105,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-102",
-      "title": "Pai, eu não quero me casar",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 123,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-103",
-      "title": "Charlotte Has Five Disciples",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 99,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-104",
-      "title": "Please Be Patient, Grand Duke",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 96,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-105",
-      "title": "The Villainess Reverses the Hourglass",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 95,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-106",
-      "title": "Actually, I Was the Real One",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 94,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-107",
-      "title": "Daughter of the Archmage",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 94,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-108",
-      "title": "Elixir of the Sun",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 92,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-109",
-      "title": "Kill the Villainess",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 91,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-110",
-      "title": "I'm a Martial Art Villainess, but I'm the Strongest",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 91,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-111",
-      "title": "Ser Uma Vilã Não É Muito Melhor?",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 88,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-112",
-      "title": "I Will Surrender My Position as Empress",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 87,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-113",
-      "title": "I Thought It Was a Common Isekai Story",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 86,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-114",
-      "title": "I'll Be the Matriarch in This Life",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 85,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-115",
-      "title": "Men of the Harem",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 80,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-116",
-      "title": "Devil Wants to Hug",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 84,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2013,7 +1656,386 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "notes": "84º capítulo informado; 94 capítulos no total, conforme lista enviada."
+      "current_chapter": 147
+    },
+    {
+      "id": "webtoon-096",
+      "title": "The Princess Is Evil",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 131
+    },
+    {
+      "id": "webtoon-097",
+      "title": "Once Again, Into the Light",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 114
+    },
+    {
+      "id": "webtoon-098",
+      "title": "A bebê esquilo é boa em tudo",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 100
+    },
+    {
+      "id": "webtoon-099",
+      "title": "Peerless Alchemist",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhua",
+      "current_chapter": 118
+    },
+    {
+      "id": "webtoon-100",
+      "title": "Your Majesty, Please Don't Kill Me Again",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 129
+    },
+    {
+      "id": "webtoon-101",
+      "title": "Just Leave Me Be",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 105
+    },
+    {
+      "id": "webtoon-102",
+      "title": "Pai, eu não quero me casar",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 123
+    },
+    {
+      "id": "webtoon-103",
+      "title": "Charlotte Has Five Disciples",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 99
+    },
+    {
+      "id": "webtoon-104",
+      "title": "Please Be Patient, Grand Duke",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 96
+    },
+    {
+      "id": "webtoon-105",
+      "title": "The Villainess Reverses the Hourglass",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 95
+    },
+    {
+      "id": "webtoon-106",
+      "title": "Actually, I Was the Real One",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 94
+    },
+    {
+      "id": "webtoon-107",
+      "title": "Daughter of the Archmage",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 94
+    },
+    {
+      "id": "webtoon-108",
+      "title": "Elixir of the Sun",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 92
+    },
+    {
+      "id": "webtoon-109",
+      "title": "Kill the Villainess",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 91
+    },
+    {
+      "id": "webtoon-110",
+      "title": "I'm a Martial Art Villainess, but I'm the Strongest",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 91
+    },
+    {
+      "id": "webtoon-111",
+      "title": "Ser Uma Vilã Não É Muito Melhor?",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 88
+    },
+    {
+      "id": "webtoon-112",
+      "title": "I Will Surrender My Position as Empress",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 87
+    },
+    {
+      "id": "webtoon-113",
+      "title": "I Thought It Was a Common Isekai Story",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 86
+    },
+    {
+      "id": "webtoon-114",
+      "title": "I'll Be the Matriarch in This Life",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 85
+    },
+    {
+      "id": "webtoon-115",
+      "title": "Men of the Harem",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 80
+    },
+    {
+      "id": "webtoon-116",
+      "title": "Devil Wants to Hug",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": 94,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "notes": "84º capítulo informado; 94 capítulos no total, conforme lista enviada.",
+      "current_chapter": 84
     },
     {
       "id": "webtoon-117",
@@ -2022,7 +2044,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 75,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2030,7 +2052,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 75
     },
     {
       "id": "webtoon-118",
@@ -2039,7 +2062,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 73,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2047,7 +2070,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 73
     },
     {
       "id": "webtoon-119",
@@ -2056,7 +2080,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 66,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2064,7 +2088,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 66
     },
     {
       "id": "webtoon-120",
@@ -2073,7 +2098,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 65,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2081,7 +2106,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 65
     },
     {
       "id": "webtoon-121",
@@ -2090,7 +2116,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 64,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2098,7 +2124,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 64
     },
     {
       "id": "webtoon-122",
@@ -2107,7 +2134,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 62,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2115,7 +2142,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 62
     },
     {
       "id": "webtoon-123",
@@ -2124,7 +2152,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 62,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2132,7 +2160,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 62
     },
     {
       "id": "webtoon-124",
@@ -2141,7 +2170,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 59,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2149,7 +2178,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 59
     },
     {
       "id": "webtoon-125",
@@ -2158,7 +2188,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 58,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2166,7 +2196,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 58
     },
     {
       "id": "webtoon-126",
@@ -2175,7 +2206,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 58,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2183,7 +2214,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 58
     },
     {
       "id": "webtoon-127",
@@ -2192,7 +2224,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 56,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2200,7 +2232,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 56
     },
     {
       "id": "webtoon-128",
@@ -2209,7 +2242,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 54,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2217,11 +2250,234 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 54
     },
     {
       "id": "webtoon-129",
       "title": "As My Husband Said, I Brought in a Lover",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 53
+    },
+    {
+      "id": "webtoon-130",
+      "title": "A Caçadora de Rank S Não Quer se Tornar uma Princesa Vilã",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 52
+    },
+    {
+      "id": "webtoon-131",
+      "title": "Of All Things, I Became a Crow",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 22
+    },
+    {
+      "id": "webtoon-132",
+      "title": "Fakes Don't Want to Be Real",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 47
+    },
+    {
+      "id": "webtoon-133",
+      "title": "When the Black Moon Rises",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 36
+    },
+    {
+      "id": "webtoon-134",
+      "title": "See You, My King",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 45
+    },
+    {
+      "id": "webtoon-135",
+      "title": "This Baby Isn't Yours",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 47
+    },
+    {
+      "id": "webtoon-136",
+      "title": "The New Empress",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "aliases": [
+        "Bird Empress"
+      ],
+      "current_chapter": 35
+    },
+    {
+      "id": "webtoon-137",
+      "title": "Knight of the Frozen Flower",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "aliases": [
+        "Ice Flower Knight"
+      ],
+      "current_chapter": 33
+    },
+    {
+      "id": "webtoon-138",
+      "title": "Circumstances of Switching Bodies",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 40
+    },
+    {
+      "id": "webtoon-139",
+      "title": "I Don't Love You Anymore",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 37
+    },
+    {
+      "id": "webtoon-140",
+      "title": "Please Don't Come to the Villainess's Stationery Store",
+      "title_pt": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "chapters": null,
+      "cast": [],
+      "author": "",
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "manhwa",
+      "current_chapter": 31
+    },
+    {
+      "id": "webtoon-141",
+      "title": "I Won't Accept Your Regrets",
       "title_pt": "",
       "country": null,
       "year": null,
@@ -2234,217 +2490,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-130",
-      "title": "A Caçadora de Rank S Não Quer se Tornar uma Princesa Vilã",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 52,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-131",
-      "title": "Of All Things, I Became a Crow",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 22,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-132",
-      "title": "Fakes Don't Want to Be Real",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 47,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-133",
-      "title": "When the Black Moon Rises",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 36,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-134",
-      "title": "See You, My King",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 45,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-135",
-      "title": "This Baby Isn't Yours",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 47,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-136",
-      "title": "The New Empress",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 35,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
       "format": "manhwa",
-      "aliases": [
-        "Bird Empress"
-      ]
-    },
-    {
-      "id": "webtoon-137",
-      "title": "Knight of the Frozen Flower",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 33,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa",
-      "aliases": [
-        "Ice Flower Knight"
-      ]
-    },
-    {
-      "id": "webtoon-138",
-      "title": "Circumstances of Switching Bodies",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 40,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-139",
-      "title": "I Don't Love You Anymore",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 37,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-140",
-      "title": "Please Don't Come to the Villainess's Stationery Store",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 31,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
-    },
-    {
-      "id": "webtoon-141",
-      "title": "I Won't Accept Your Regrets",
-      "title_pt": "",
-      "country": null,
-      "year": null,
-      "episodes": null,
-      "chapters": 46,
-      "cast": [],
-      "author": "",
-      "watched_year": null,
-      "status": "watching",
-      "list": "library",
-      "cover": "",
-      "rating": null,
-      "format": "manhwa"
+      "current_chapter": 46
     },
     {
       "id": "webtoon-142",
@@ -2453,7 +2500,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 16,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2461,7 +2508,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 16
     },
     {
       "id": "webtoon-143",
@@ -2470,7 +2518,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 10,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2478,7 +2526,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 10
     },
     {
       "id": "webtoon-144",
@@ -2487,7 +2536,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 48,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2495,7 +2544,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 48
     },
     {
       "id": "webtoon-145",
@@ -2504,7 +2554,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 11,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2512,7 +2562,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 11
     },
     {
       "id": "webtoon-146",
@@ -2529,7 +2580,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-147",
@@ -2538,7 +2590,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 18,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2547,7 +2599,8 @@
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "content_warning": "18+"
+      "content_warning": "18+",
+      "current_chapter": 18
     },
     {
       "id": "webtoon-148",
@@ -2556,7 +2609,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 27,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2564,7 +2617,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 27
     },
     {
       "id": "webtoon-149",
@@ -2573,7 +2627,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 30,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2584,7 +2638,8 @@
       "format": "manhwa",
       "tags": [
         "BL"
-      ]
+      ],
+      "current_chapter": 30
     },
     {
       "id": "webtoon-150",
@@ -2593,7 +2648,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 40,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2601,7 +2656,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 40
     },
     {
       "id": "webtoon-151",
@@ -2610,7 +2666,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 38,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2618,7 +2674,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 38
     },
     {
       "id": "webtoon-152",
@@ -2627,7 +2684,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 16,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2635,7 +2692,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 16
     },
     {
       "id": "webtoon-153",
@@ -2644,7 +2702,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 5,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2652,7 +2710,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 5
     },
     {
       "id": "webtoon-154",
@@ -2661,7 +2720,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 12,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2669,7 +2728,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 12
     },
     {
       "id": "webtoon-155",
@@ -2678,7 +2738,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 25,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2686,7 +2746,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 25
     },
     {
       "id": "webtoon-156",
@@ -2695,7 +2756,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 43,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2703,7 +2764,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 43
     },
     {
       "id": "webtoon-157",
@@ -2712,7 +2774,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 50,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2723,7 +2785,8 @@
       "format": "manhwa",
       "aliases": [
         "The Princess's Guide to Breaking Up"
-      ]
+      ],
+      "current_chapter": 50
     },
     {
       "id": "webtoon-158",
@@ -2732,7 +2795,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 26,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2740,7 +2803,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 26
     },
     {
       "id": "webtoon-159",
@@ -2749,7 +2813,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 29,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2757,7 +2821,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 29
     },
     {
       "id": "webtoon-160",
@@ -2766,7 +2831,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 12,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2774,7 +2839,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 12
     },
     {
       "id": "webtoon-161",
@@ -2783,7 +2849,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 49,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2791,7 +2857,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 49
     },
     {
       "id": "webtoon-162",
@@ -2800,7 +2867,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 48,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2808,7 +2875,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 48
     },
     {
       "id": "webtoon-163",
@@ -2817,7 +2885,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 34,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2825,7 +2893,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 34
     },
     {
       "id": "webtoon-164",
@@ -2834,7 +2903,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 24,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2842,7 +2911,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 24
     },
     {
       "id": "webtoon-165",
@@ -2851,7 +2921,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 14,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2859,7 +2929,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 14
     },
     {
       "id": "webtoon-166",
@@ -2876,7 +2947,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-167",
@@ -2885,7 +2957,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 37,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2893,7 +2965,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 37
     },
     {
       "id": "webtoon-168",
@@ -2902,7 +2975,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 7,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2910,7 +2983,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 7
     },
     {
       "id": "webtoon-169",
@@ -2919,7 +2993,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 36,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2927,7 +3001,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 36
     },
     {
       "id": "webtoon-170",
@@ -2936,7 +3011,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 16,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2944,7 +3019,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 16
     },
     {
       "id": "webtoon-171",
@@ -2953,7 +3029,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 16,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2961,7 +3037,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 16
     },
     {
       "id": "webtoon-172",
@@ -2970,7 +3047,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 40,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2981,7 +3058,8 @@
       "format": "manhwa",
       "aliases": [
         "Eu Vi o Futuro com o Grão-Duque Assassino"
-      ]
+      ],
+      "current_chapter": 40
     },
     {
       "id": "webtoon-173",
@@ -2990,7 +3068,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 12,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -2998,7 +3076,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 12
     },
     {
       "id": "webtoon-174",
@@ -3007,7 +3086,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 3,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3015,7 +3094,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 3
     },
     {
       "id": "webtoon-175",
@@ -3024,7 +3104,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 36,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3032,7 +3112,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 36
     },
     {
       "id": "webtoon-176",
@@ -3041,7 +3122,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 13,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3049,7 +3130,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 13
     },
     {
       "id": "webtoon-177",
@@ -3058,7 +3140,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 17,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3066,7 +3148,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 17
     },
     {
       "id": "webtoon-178",
@@ -3075,7 +3158,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 62,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3083,7 +3166,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 62
     },
     {
       "id": "webtoon-179",
@@ -3092,7 +3176,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 13,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3100,7 +3184,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 13
     },
     {
       "id": "webtoon-180",
@@ -3109,7 +3194,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 9,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3117,7 +3202,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 9
     },
     {
       "id": "webtoon-181",
@@ -3126,7 +3212,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 20,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3134,7 +3220,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 20
     },
     {
       "id": "webtoon-182",
@@ -3143,7 +3230,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 38,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3151,7 +3238,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 38
     },
     {
       "id": "webtoon-183",
@@ -3160,7 +3248,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 6,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3168,7 +3256,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 6
     },
     {
       "id": "webtoon-184",
@@ -3177,7 +3266,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 27,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3185,7 +3274,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 27
     },
     {
       "id": "webtoon-185",
@@ -3194,7 +3284,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 19,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3202,7 +3292,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 19
     },
     {
       "id": "webtoon-186",
@@ -3211,7 +3302,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 22,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3219,7 +3310,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 22
     },
     {
       "id": "webtoon-187",
@@ -3228,7 +3320,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 33,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3239,7 +3331,8 @@
       "format": "manhwa",
       "aliases": [
         "Guide to a Male Lead's Ordinary Life"
-      ]
+      ],
+      "current_chapter": 33
     },
     {
       "id": "webtoon-188",
@@ -3248,7 +3341,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 15,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3256,7 +3349,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 15
     },
     {
       "id": "webtoon-189",
@@ -3273,7 +3367,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-190",
@@ -3282,7 +3377,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 24,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3290,7 +3385,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 24
     },
     {
       "id": "webtoon-191",
@@ -3299,7 +3395,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 2,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3307,7 +3403,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 2
     },
     {
       "id": "webtoon-192",
@@ -3316,7 +3413,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 5,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3324,7 +3421,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 5
     },
     {
       "id": "webtoon-193",
@@ -3333,7 +3431,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 26,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3341,7 +3439,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 26
     },
     {
       "id": "webtoon-194",
@@ -3350,7 +3449,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 23,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -3358,7 +3457,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 23
     },
     {
       "id": "webtoon-195",
@@ -3371,11 +3471,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-196",
@@ -3388,11 +3489,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-197",
@@ -3405,11 +3507,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-198",
@@ -3422,11 +3525,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-199",
@@ -3439,14 +3543,15 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "manhwa",
       "aliases": [
         "O Plano Final Perfeito da Vilã em um Conto de Fadas"
-      ]
+      ],
+      "current_chapter": null
     },
     {
       "id": "webtoon-200",
@@ -3459,11 +3564,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-201",
@@ -3476,7 +3582,7 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
@@ -3486,7 +3592,8 @@
       ],
       "tags": [
         "BL"
-      ]
+      ],
+      "current_chapter": null
     },
     {
       "id": "webtoon-202",
@@ -3499,11 +3606,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-203",
@@ -3516,11 +3624,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-204",
@@ -3533,11 +3642,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-205",
@@ -3550,11 +3660,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-206",
@@ -3567,11 +3678,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-207",
@@ -3584,11 +3696,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-208",
@@ -3601,11 +3714,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-209",
@@ -3618,11 +3732,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-210",
@@ -3635,11 +3750,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-211",
@@ -3652,11 +3768,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-212",
@@ -3669,11 +3786,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-213",
@@ -3686,11 +3804,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-214",
@@ -3703,11 +3822,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-215",
@@ -3720,11 +3840,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-216",
@@ -3737,11 +3858,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-217",
@@ -3754,11 +3876,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-218",
@@ -3771,11 +3894,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-219",
@@ -3788,11 +3912,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-220",
@@ -3805,11 +3930,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-221",
@@ -3822,11 +3948,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-222",
@@ -3839,11 +3966,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-223",
@@ -3856,11 +3984,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-224",
@@ -3873,11 +4002,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-225",
@@ -3890,11 +4020,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-226",
@@ -3907,11 +4038,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-227",
@@ -3924,11 +4056,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-228",
@@ -3941,11 +4074,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-229",
@@ -3958,11 +4092,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-230",
@@ -3975,11 +4110,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-231",
@@ -3992,11 +4128,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-232",
@@ -4009,11 +4146,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-233",
@@ -4026,11 +4164,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-234",
@@ -4043,11 +4182,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-235",
@@ -4060,11 +4200,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-236",
@@ -4077,11 +4218,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-237",
@@ -4094,11 +4236,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-238",
@@ -4111,14 +4254,15 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "manhwa",
       "aliases": [
         "To You Who Never Loved Me"
-      ]
+      ],
+      "current_chapter": null
     },
     {
       "id": "webtoon-239",
@@ -4131,11 +4275,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-240",
@@ -4148,14 +4293,15 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "manhwa",
       "tags": [
         "BL"
-      ]
+      ],
+      "current_chapter": null
     },
     {
       "id": "webtoon-241",
@@ -4168,11 +4314,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-242",
@@ -4185,11 +4332,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-243",
@@ -4202,11 +4350,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-244",
@@ -4219,11 +4368,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-245",
@@ -4236,11 +4386,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-246",
@@ -4253,11 +4404,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-247",
@@ -4270,11 +4422,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-248",
@@ -4287,11 +4440,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-249",
@@ -4304,11 +4458,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-250",
@@ -4321,11 +4476,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-251",
@@ -4338,11 +4494,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-252",
@@ -4355,11 +4512,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-253",
@@ -4372,11 +4530,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-254",
@@ -4389,11 +4548,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-255",
@@ -4402,16 +4562,17 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 18,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "manhwa",
-      "content_warning": "18+"
+      "content_warning": "18+",
+      "current_chapter": null
     },
     {
       "id": "webtoon-256",
@@ -4424,11 +4585,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-257",
@@ -4441,11 +4603,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-258",
@@ -4458,11 +4621,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-259",
@@ -4475,11 +4639,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-260",
@@ -4492,11 +4657,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-261",
@@ -4509,11 +4675,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-262",
@@ -4526,11 +4693,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-263",
@@ -4543,11 +4711,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-264",
@@ -4560,11 +4729,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-265",
@@ -4577,11 +4747,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-266",
@@ -4594,11 +4765,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-267",
@@ -4611,11 +4783,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-268",
@@ -4628,11 +4801,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-269",
@@ -4645,11 +4819,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-270",
@@ -4662,11 +4837,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-271",
@@ -4679,11 +4855,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-272",
@@ -4696,11 +4873,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-273",
@@ -4713,11 +4891,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-274",
@@ -4730,11 +4909,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-275",
@@ -4747,11 +4927,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-276",
@@ -4764,11 +4945,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-277",
@@ -4781,11 +4963,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-278",
@@ -4798,11 +4981,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-279",
@@ -4815,11 +4999,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-280",
@@ -4832,11 +5017,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-281",
@@ -4849,11 +5035,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-282",
@@ -4866,11 +5053,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-283",
@@ -4883,11 +5071,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-284",
@@ -4900,11 +5089,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-285",
@@ -4917,11 +5107,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-286",
@@ -4934,11 +5125,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manga"
+      "format": "manga",
+      "current_chapter": null
     },
     {
       "id": "webtoon-287",
@@ -4951,11 +5143,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-288",
@@ -4968,11 +5161,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-289",
@@ -4985,11 +5179,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-290",
@@ -5002,11 +5197,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-291",
@@ -5019,11 +5215,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-292",
@@ -5036,11 +5233,12 @@
       "cast": [],
       "author": "",
       "watched_year": null,
-      "status": "watching",
+      "status": "planned",
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-293",
@@ -5057,7 +5255,8 @@
       "list": "library",
       "cover": "",
       "rating": 10,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-294",
@@ -5074,7 +5273,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-295",
@@ -5091,7 +5291,8 @@
       "list": "library",
       "cover": "",
       "rating": 8,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-296",
@@ -5108,7 +5309,8 @@
       "list": "library",
       "cover": "",
       "rating": 9,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-297",
@@ -5125,7 +5327,8 @@
       "list": "library",
       "cover": "",
       "rating": 6,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": null
     },
     {
       "id": "webtoon-298",
@@ -5134,7 +5337,7 @@
       "country": null,
       "year": null,
       "episodes": null,
-      "chapters": 139,
+      "chapters": null,
       "cast": [],
       "author": "",
       "watched_year": null,
@@ -5142,7 +5345,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhwa"
+      "format": "manhwa",
+      "current_chapter": 139
     },
     {
       "id": "webtoon-299",
@@ -5159,7 +5363,8 @@
       "list": "library",
       "cover": "",
       "rating": null,
-      "format": "manhua"
+      "format": "manhua",
+      "current_chapter": null
     }
   ],
   "structure": {
