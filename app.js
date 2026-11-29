@@ -4,7 +4,7 @@ function readStatuses(){try{return JSON.parse(localStorage.getItem(STATUS_KEY)||
 function effectiveStatus(x){return readStatuses()[progressId(x)]??x.status??"planned"}
 function readFavorites(){try{return JSON.parse(localStorage.getItem(FAVORITE_KEY)||"{}")}catch{return {}}}
 function effectiveFavorite(x){return readFavorites()[progressId(x)]||(effectiveStatus(x)==="dropped"?"dropped":"")}
-function favoriteIcon(x){const icons={favorite:"❤️",loved:"✨",liked:"⭐",dropped:"🔖"};return icons[effectiveFavorite(x)]||""}
+function favoriteIcon(x){const icons={favorite:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg>',loved:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14Z"/></svg>',liked:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>',dropped:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.5L5 21V4.5a1 1 0 0 1 1-1Z"/><path d="m9 9 6 6m0-6-6 6"/></svg>'};return icons[effectiveFavorite(x)]||""}
 function favoriteClass(x){return effectiveFavorite(x)||"none"}
 function favoriteName(x){return ({favorite:"Amei",loved:"Adorei",liked:"Gostei",dropped:"Dropados","":"Sem favoritos"})[effectiveFavorite(x)]||"Sem favoritos"}
 function readProgress(){try{return JSON.parse(localStorage.getItem(PROGRESS_KEY)||"{}")}catch{return {}}}
