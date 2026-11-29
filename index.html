@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
-  <script src="app.js?v=29" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <script src="app.js?v=30" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -41,13 +41,15 @@
       </div>
       <div class="stats" aria-live="polite">
         <article class="stat-card"><strong id="total-count">0</strong><span class="stat-label">na minha lista</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="total-drama-count">0</strong></span><span><b>Webtoons</b><strong id="total-web-count">0</strong></span></div></article>
+        <article class="stat-card"><strong id="watching-count">0</strong><span class="stat-label">em andamento</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="watching-drama-count">0</strong></span><span><b>Webtoons</b><strong id="watching-web-count">0</strong></span></div></article>
         <article class="stat-card"><strong id="completed-count">0</strong><span class="stat-label">concluídos</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="completed-drama-count">0</strong></span><span><b>Webtoons</b><strong id="completed-web-count">0</strong></span></div></article>
         <article class="stat-card"><strong id="watchlist-count">0</strong><span class="stat-label">quero acompanhar</span><div class="stat-breakdown"><span><b>Dramas</b><strong id="watchlist-drama-count">0</strong></span><span><b>Webtoons</b><strong id="watchlist-web-count">0</strong></span></div></article>
       </div>
       <nav class="tabs format-tabs" aria-label="Filtrar por formato">
-        <button class="tab active" data-view="all">Tudo <span id="tab-all-count">0</span></button>
-        <button class="tab" data-view="drama">Dramas <span id="tab-drama-count">0</span></button>
+        <button class="tab active" data-view="drama">Dramas <span id="tab-drama-count">0</span></button>
         <button class="tab" data-view="webtoons">Webtoons <span id="tab-webtoons-count">0</span></button>
+        <button class="tab" data-view="watching">Em andamento <span id="tab-watching-count">0</span></button>
+        <button class="tab" data-view="completed">Concluídos <span id="tab-completed-count">0</span></button>
         <button class="tab" data-view="watchlist">Quero acompanhar <span id="tab-watchlist-count">0</span></button>
       </nav>
       <nav class="tabs subcategory-tabs" id="subcategory-tabs" aria-label="Categorias" hidden>
