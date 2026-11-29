@@ -61,14 +61,14 @@ function detailEditMarkup(item){
  return '<form class="detail-manual-editor" id="detail-manual-editor"><h3>Editar informações da obra</h3><div class="detail-manual-grid">'+fields.map(([name,label,value,type])=>'<label class="detail-field"><span>'+label+'</span><input type="'+type+'" name="'+name+'" value="'+escapeHtml(value)+'" '+(type==="number"?'min="0" step="1"':'')+'></label>').join("")+'</div><label class="detail-field detail-summary-editor"><span>Resumo</span><textarea name="summary" rows="4">'+escapeHtml(item.summary||"")+'</textarea></label><div class="detail-manual-actions"><button type="button" class="detail-cancel-edit">Cancelar</button><button type="submit" class="detail-save-edit">Salvar alterações</button></div></form>';
 }
 $("detail-edit-toggle").addEventListener("click",()=>{
- const copy=$(".detail-copy");if(!copy)return;
+ const copy=document.querySelector(".detail-copy");if(!copy)return;
  const existing=copy.querySelector(".detail-manual-editor");
  if(existing){existing.remove();$("detail-edit-toggle").classList.remove("active");return;}
  copy.insertAdjacentHTML("beforeend",detailEditMarkup(window.__mioruneCurrentItem));
  $("detail-edit-toggle").classList.add("active");
 });
 $("detail-content").addEventListener("click",event=>{
- if(event.target.closest(".detail-cancel-edit")){$(".detail-manual-editor")?.remove();$("detail-edit-toggle").classList.remove("active");}
+ if(event.target.closest(".detail-cancel-edit")){document.querySelector(".detail-manual-editor")?.remove();$("detail-edit-toggle").classList.remove("active");}
 });
 $("detail-content").addEventListener("submit",event=>{
  if(event.target.id!=="detail-manual-editor")return;
