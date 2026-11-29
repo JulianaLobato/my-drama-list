@@ -156,18 +156,13 @@ body.detail-open{overflow:hidden}
 .status-indicator--completed{background:#e8efea;color:#55745e}
 .status-indicator--planned{background:#f1eaf0;color:#80657b}
 .status-indicator--dropped{background:#f4e8e7;color:#a85e58}
-.card-edit-button{position:absolute;top:10px;right:10px;z-index:4;display:grid;place-items:center;width:29px;height:29px;padding:0;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(250,247,249,.96);color:#725d70;box-shadow:0 2px 9px rgba(35,24,36,.14);cursor:pointer;transition:background .18s,color .18s,transform .18s}
-.card-edit-button:hover,.card-edit-button:focus-visible{background:#554052;color:#fff;transform:scale(1.06);outline:none}
-.card-edit-button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .favorite-badge{right:46px;width:29px;height:29px;font-size:16px}
 .favorite-badge svg{width:17px;height:17px}
 .status-editor,.favorite-editor{display:none}
 .drama-card.is-editing .status-editor,.drama-card.is-editing .favorite-editor{display:flex}
-.drama-card.is-editing .card-edit-button{background:#554052;color:#fff}
 
 
 /* Edição de status e favorito dentro dos detalhes da obra */
-.card-edit-button{display:none!important}
 .favorite-badge{right:10px;width:38px;height:38px;font-size:21px}
 .favorite-badge svg{width:21px;height:21px}
 .detail-editors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;padding-top:18px;border-top:1px solid #ddd2db}
@@ -188,8 +183,6 @@ body.detail-open{overflow:hidden}
 
 /* Progresso exibido como texto simples no card; lápis abre a edição */
 .progress-text{margin:10px 0 0;color:#8d858e;font:500 10px/1.5 "DM Sans",sans-serif;letter-spacing:.1px}
-.card-edit-button{display:grid!important;top:10px;right:10px;width:30px;height:30px;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(250,247,249,.96);color:#725d70;box-shadow:0 2px 9px rgba(35,24,36,.14)}
-.card-edit-button svg{width:15px;height:15px}
 .drama-card .favorite-badge{right:48px}
 .stats{flex-wrap:wrap}
 @media(max-width:650px){.stats{gap:10px}.stat-card{flex:1 1 calc(50% - 10px);margin-right:0}}
