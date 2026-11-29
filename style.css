@@ -181,3 +181,6 @@ body.detail-open{overflow:hidden}
 .episode-progress .episode-control strong{min-width:24px;color:var(--text,#eee);font-size:.82rem;font-weight:700;text-align:right}
 .detail-episode-field input{width:100%;min-width:0;padding:10px 12px;border:1px solid #ded5dc;border-radius:3px;background:#fffdfc;color:#554052;font:500 12px "DM Sans",sans-serif}
 .detail-episode-field input:focus{outline:2px solid #b99ba9;outline-offset:2px}
+
+.detail-chapter-field input{width:100%;min-width:0;padding:10px 12px;border:1px solid #ded5dc;border-radius:3px;background:#fffdfc;color:#554052;font:500 12px "DM Sans",sans-serif}
+.detail-chapter-field input:focus{outline:2px solid #b99ba9;outline-offset:2px}
