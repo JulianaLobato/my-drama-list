@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-09",
   "items": [
     {
       "id": "watched-01",
@@ -5455,7 +5455,7 @@
       "country": "China",
       "year": 2026,
       "episodes": 30,
-      "current_episode": 1,
+      "current_episode": 30,
       "cast": [
         "Li Hongyi",
         "Sun Zhenni",
@@ -5463,6 +5463,36 @@
         "Zhang Kangle",
         "Ma Wenyuan",
         "Bai Shu"
+      ],
+      "watched_year": null,
+      "status": "completed",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "drama",
+      "category": "cdrama",
+      "favorite": "favorite"
+    },
+    {
+      "id": "planned-02",
+      "title": "The Melody of Love",
+      "title_pt": "A Melodia do Amor",
+      "title_pt2": "",
+      "country": "China",
+      "year": 2026,
+      "episodes": 15,
+      "current_episode": 3,
+      "cast": [
+        "Li Yitong",
+        "Chen Xinhai",
+        "Gu Zicheng",
+        "Yang Shize",
+        "Chen Zhiyan",
+        "Li Gengyun",
+        "Xiao Yan",
+        "Zhao Yibo",
+        "Rao Jiadi",
+        "He Luoluo"
       ],
       "watched_year": null,
       "status": "watching",
