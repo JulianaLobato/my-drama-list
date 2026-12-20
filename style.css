@@ -301,3 +301,15 @@ body.detail-open{overflow:hidden}
 .favorite-field{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
 .add-item-grid .favorite-choice-group{margin-top:4px}
 @media(max-width:600px){.favorite-choice{width:35px;height:35px}.favorite-choice-group{gap:7px}}
+
+/* Paginação da coleção: 20 títulos por página */
+.pagination{display:flex;flex-direction:column;align-items:center;gap:12px;margin:28px auto 10px}
+.pagination:empty{display:none}
+.pagination-info{font-size:12px;color:var(--muted,#8b7d89);letter-spacing:.04em}
+.pagination-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px}
+.pagination-number,.pagination-arrow{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--line,#ded3dc);border-radius:50%;background:transparent;color:var(--ink,#302832);font:inherit;font-size:13px;cursor:pointer;transition:all .18s ease}
+.pagination-number:hover,.pagination-arrow:hover:not(:disabled){border-color:var(--plum,#70566f);color:var(--plum,#70566f)}
+.pagination-number.is-current{background:var(--plum,#70566f);border-color:var(--plum,#70566f);color:#fff}
+.pagination-arrow{font-size:22px;line-height:1}
+.pagination-arrow:disabled{opacity:.3;cursor:not-allowed}
+@media(max-width:480px){.pagination{margin-top:22px}.pagination-controls{gap:5px}.pagination-number,.pagination-arrow{min-width:33px;height:33px;padding:0 8px}}
