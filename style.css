@@ -253,3 +253,41 @@ body.detail-open{overflow:hidden}
 .add-item-actions button{padding:10px 15px;border:1px solid #b9a8b5;border-radius:3px;background:transparent;color:#665568;font:600 11px "DM Sans",sans-serif;cursor:pointer}
 .add-item-actions .add-item-save{border-color:#59465b;background:#59465b;color:#fff}
 @media(max-width:650px){.add-item-layout{grid-template-columns:1fr;gap:16px;padding:18px}.add-item-art-frame{min-height:135px;padding:15px}.add-art-mark{font-size:36px}.add-item-grid{grid-template-columns:1fr}.add-item-copy{padding:8px 0}.adding-item .detail-dialog{max-height:92vh}}
+
+
+/* Detalhes da obra: melhor aproveitamento do espaço em telas pequenas */
+.detail-dialog{width:min(980px,100%);border-radius:5px}
+.detail-layout{grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:34px;padding:34px}
+.detail-poster{width:100%;max-height:520px}
+.detail-copy{min-width:0}
+.detail-copy .eyebrow{margin-bottom:16px}
+.detail-facts{margin:14px 0}
+.detail-cast{margin:18px 0}
+.detail-editors{gap:14px}
+@media(max-width:600px){
+ .detail-modal{padding:8px;place-items:center}
+ .detail-dialog{width:100%;max-height:94dvh;border-radius:4px}
+ .detail-layout{display:block;padding:20px 20px 26px}
+ .detail-poster{float:left;width:clamp(82px,25vw,108px);height:clamp(123px,37.5vw,162px);max-height:none;aspect-ratio:2/3;margin:0 16px 12px 0}
+ .detail-copy{display:contents}
+ .detail-copy>.eyebrow{padding-top:5px;margin:0 0 13px;font-size:8px;letter-spacing:1.8px}
+ .detail-copy>h2{margin:0 0 8px;font-size:clamp(21px,6vw,27px);line-height:1.12;overflow-wrap:anywhere}
+ .detail-copy>.detail-subtitle{margin:0 0 9px;font-size:14px;line-height:1.45}
+ .detail-copy>.detail-facts{margin:0 0 14px;font-size:11px;line-height:1.55}
+ .detail-copy>.detail-cast{clear:both;margin:18px 0 20px;font-size:13px;line-height:1.65}
+ .detail-summary{clear:both;padding-top:15px}
+ .detail-summary h3{font-size:17px}
+ .detail-summary p{font-size:13px;line-height:1.65}
+ .detail-editors{clear:both;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px;padding-top:16px}
+ .detail-editors h3{font-size:15px}
+ .detail-field{min-width:0;font-size:10px}
+ .detail-field select,.detail-episode-field input,.detail-chapter-field input{padding:11px 10px;font-size:13px}
+ .detail-actions{top:8px;margin:8px 8px -40px 0;gap:6px}
+ .detail-actions .detail-close,.detail-edit-toggle{width:34px;height:34px}
+ .detail-manual-editor{clear:both;margin-top:18px;padding:14px}
+ .detail-manual-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+}
+@media(max-width:360px){
+ .detail-layout{padding:17px 15px 22px}
+ .detail-editors,.detail-manual-grid{grid-template-columns:1fr}
+}
