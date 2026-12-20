@@ -326,3 +326,7 @@ body.detail-open{overflow:hidden}
 .detail-genres{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 15px}
 .genre-chip{display:inline-flex;padding:5px 9px;border-radius:20px;background:#eee8ee;color:#665166;font-size:9px}
 @media(max-width:650px){.personal-stats{grid-template-columns:1fr;gap:8px}.backup-tools{flex-wrap:wrap}.backup-tools>span{width:100%}}
+
+.progress-track{height:4px;margin:8px 0 3px;overflow:hidden;border-radius:8px;background:#e9e3e8}
+.progress-track span{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#80657f,#b99bad);transition:width .25s ease}
+.drama-card:focus-within .progress-track span{background:#73566f}
