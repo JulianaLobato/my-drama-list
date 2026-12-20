@@ -95,7 +95,7 @@ function render(){
  $("completed-count").textContent=count.completedDrama+count.completedWeb+count.completedAnim;$("completed-drama-count").textContent=count.completedDrama;$("completed-web-count").textContent=count.completedWeb;$("completed-animation-count").textContent=count.completedAnim;
  $("watchlist-count").textContent=count.wish;$("watchlist-drama-count").textContent=count.wishDrama;$("watchlist-web-count").textContent=count.wishWeb;$("watchlist-animation-count").textContent=count.wishAnim;
  $("tab-drama-count").textContent=count.drama;$("tab-webtoons-count").textContent=count.web;$("tab-animations-count").textContent=count.anim;
- $("tab-watching-count").textContent=count.watchingDrama+count.watchingWeb+count.watchingAnim;$("tab-completed-count").textContent=count.completedDrama+count.completedWeb+count.completedAnim;$("tab-watchlist-count").textContent=count.wish;
+
  let items=state.items.filter(x=>state.view==="watchlist"?isWatchlist(x):state.view==="watching"?effectiveStatus(x)==="watching":state.view==="completed"?effectiveStatus(x)==="completed":state.view==="drama"?x.format==="drama":state.view==="webtoons"?isWebtoon(x):isAnimation(x));
  if(state.subview!=="all"){
   if(state.subview==="kdrama")items=items.filter(x=>x.format==="drama"&&x.country==="South Korea");
