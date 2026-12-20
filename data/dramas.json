@@ -5500,7 +5500,42 @@
       "cover": "",
       "rating": null,
       "format": "drama",
-      "category": "cdrama"
+      "category": "cdrama",
+      "favorite": "favorite"
+    },
+    {
+      "id": "planned-03",
+      "title": "A Princesa Real",
+      "title_pt": "",
+      "title_pt2": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "current_episode": 20,
+      "cast": [],
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "drama"
+    },
+    {
+      "id": "planned-04",
+      "title": "Um Choque de Amor",
+      "title_pt": "",
+      "title_pt2": "",
+      "country": null,
+      "year": null,
+      "episodes": null,
+      "current_episode": 4,
+      "cast": [],
+      "watched_year": null,
+      "status": "watching",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "drama"
     }
   ],
   "structure": {
