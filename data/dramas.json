@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-20",
   "items": [
     {
       "id": "watched-01",
@@ -5480,8 +5480,8 @@
       "title_pt2": "",
       "country": "China",
       "year": 2026,
-      "episodes": 15,
-      "current_episode": 3,
+      "episodes": 40,
+      "current_episode": 36,
       "cast": [
         "Li Yitong",
         "Chen Xinhai",
