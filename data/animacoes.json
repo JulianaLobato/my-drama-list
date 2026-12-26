@@ -1,7 +1,41 @@
 {
   "version": 2,
-  "last_updated": "2026-12-20",
-  "items": [],
+  "last_updated": "2026-12-26",
+  "items": [
+    {
+      "id": "anime-black-clover",
+      "title": "Black Clover",
+      "title_pt": "Black Clover",
+      "title_pt2": "",
+      "original_title_native": "ブラッククローバー",
+      "original_title_romanized": "Burakku Kurōbā",
+      "country": "Japan",
+      "year": 2017,
+      "episodes": 183,
+      "current_episode": 183,
+      "cast": [
+        "Gakuto Kajiwara",
+        "Nobunaga Shimazaki",
+        "Kana Yūki",
+        "Junichi Suwabe",
+        "Jun Fukuyama"
+      ],
+      "watched_year": 2026,
+      "status": "completed",
+      "list": "library",
+      "cover": "",
+      "rating": null,
+      "format": "anime",
+      "season_completed": 5,
+      "season_episode_count": 13,
+      "summary": "Em um mundo onde a magia define tudo, Asta nasce sem poderes mágicos, mas recebe uma rara habilidade antimagia. Ao lado de seu rival Yuno, ele enfrenta desafios para realizar o sonho de se tornar o Rei Mago. Registro atualizado até o episódio 183, final da temporada que você acabou de assistir.",
+      "genres": [
+        "Ação",
+        "Fantasia",
+        "Aventura"
+      ]
+    }
+  ],
   "structure": {
     "animations": [
       "anime",
