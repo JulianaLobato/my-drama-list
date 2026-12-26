@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "items": [
     {
       "id": "watched-01",
@@ -1964,7 +1964,7 @@
       "country": "China",
       "year": 2026,
       "episodes": 40,
-      "current_episode": 36,
+      "current_episode": 40,
       "cast": [
         "Li Yitong",
         "Chen Xinhai",
@@ -1975,19 +1975,26 @@
         "Xiao Yan",
         "Zhao Yibo",
         "Rao Jiadi",
-        "He Luoluo"
+        "He Luoluo",
+        "Guo Junchen",
+        "Chang Huasen"
       ],
-      "watched_year": null,
-      "status": "watching",
+      "watched_year": 2026,
+      "status": "completed",
       "list": "library",
       "cover": "",
       "rating": null,
       "format": "drama",
       "category": "cdrama",
       "favorite": "favorite",
-      "original_title_native": "",
-      "original_title_romanized": "",
-      "genres": []
+      "original_title_native": "古乐风华录",
+      "original_title_romanized": "Gǔyuè Fēnghuá Lù",
+      "genres": [
+        "Romance",
+        "Fantasia",
+        "Drama de época"
+      ],
+      "summary": "Uma musicista que esconde sua identidade faz um pacto com um espírito musical sem memória. Juntos, enfrentam antigos conflitos, reúnem espíritos sagrados e buscam restaurar uma partitura divina."
     },
     {
       "id": "planned-03",
